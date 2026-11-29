@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 43,
     "video": 39,
-    "story": 160,
+    "story": 161,
     "ad": 3,
     "tt_video": 40,
     "tt_carousel": 38
   },
   "last_story": {
-    "id": "s048",
+    "id": "s049",
     "exam": "TYT",
-    "subject": "Türkçe",
-    "q": "Hangisi bir sıfat tamlamasıdır?",
+    "subject": "Matematik",
+    "q": "Saat tam 3:00'te akrep ile yelkovan arasındaki dar açı kaç derecedir?",
     "options": [
-      "okulun bahçesi",
-      "ev ödevi",
-      "kırmızı elma",
-      "hızlı koştu",
-      "kitabın kapağı"
+      "60°",
+      "90°",
+      "120°",
+      "45°",
+      "180°"
     ],
-    "answer": 2,
-    "explain": "\"kırmızı\" sıfat, \"elma\" isim"
+    "answer": 1,
+    "explain": "Her saat aralığı 30° → 3 · 30 = 90°"
   },
   "posted": {
     "2026-10-20": {
@@ -2033,6 +2033,13 @@
         "item": "c001",
         "media_id": "18183723094441305",
         "at": "2026-11-29T12:00:38+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s049",
+        "media_id": "17918151756490362,18180377761480868",
+        "at": "2026-11-29T14:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
