@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 42,
     "video": 39,
-    "story": 159,
+    "story": 160,
     "ad": 3,
     "tt_video": 40,
     "tt_carousel": 38
   },
   "last_story": {
-    "id": "s047",
+    "id": "s048",
     "exam": "TYT",
-    "subject": "Fizik",
-    "q": "Kuvvetin birimi hangisidir?",
+    "subject": "Türkçe",
+    "q": "Hangisi bir sıfat tamlamasıdır?",
     "options": [
-      "Joule",
-      "Watt",
-      "Newton",
-      "Pascal",
-      "Volt"
+      "okulun bahçesi",
+      "ev ödevi",
+      "kırmızı elma",
+      "hızlı koştu",
+      "kitabın kapağı"
     ],
     "answer": 2,
-    "explain": "Newton (N)"
+    "explain": "\"kırmızı\" sıfat, \"elma\" isim"
   },
   "posted": {
-    "2026-10-19": {
-      "story1": {
-        "kind": "story",
-        "item": "s011",
-        "media_id": "18118913936106383,18155634391517186",
-        "at": "2026-10-19T10:45:23+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v003",
-        "media_id": "18097912706544536",
-        "at": "2026-10-19T12:00:37+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s012",
-        "media_id": "18429708853180054,18119591923760730",
-        "at": "2026-10-19T14:45:24+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c004",
-        "media_id": "18503749429096596",
-        "at": "2026-10-19T17:05:59+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s013",
-        "media_id": "18091697564222099,18128672995883301",
-        "at": "2026-10-19T21:08:08+03:00",
-        "mode": "auto"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s014",
-        "media_id": "17997160446045417,18131943632508873",
-        "at": "2026-10-19T22:15:29+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v002",
-        "media_id": "v_inbox_file~v2.7698472762662471686:SEND_TO_USER_INBOX",
-        "at": "2026-10-19T23:08:47+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c001",
-        "media_id": "p_inbox_url~v2.7698473052245395508:SEND_TO_USER_INBOX",
-        "at": "2026-10-19T23:09:00+03:00"
-      }
-    },
     "2026-10-20": {
       "story1": {
         "kind": "story",
@@ -2071,6 +2017,15 @@
         "item": "s047",
         "media_id": "17978975298141196,18134605387691870",
         "at": "2026-11-28T22:15:27+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-11-29": {
+      "story1": {
+        "kind": "story",
+        "item": "s048",
+        "media_id": "17984210976067531,18140825743650014",
+        "at": "2026-11-29T10:45:31+03:00",
         "mode": "auto"
       }
     }
