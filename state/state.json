@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 43,
     "video": 40,
-    "story": 161,
+    "story": 162,
     "ad": 3,
     "tt_video": 41,
     "tt_carousel": 38
   },
   "last_story": {
-    "id": "s049",
+    "id": "s050",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "Saat tam 3:00'te akrep ile yelkovan arasındaki dar açı kaç derecedir?",
+    "subject": "Coğrafya",
+    "q": "Ekvatora yaklaştıkça ortalama sıcaklık genel olarak nasıl değişir?",
     "options": [
-      "60°",
-      "90°",
-      "120°",
-      "45°",
-      "180°"
+      "Azalır",
+      "Değişmez",
+      "Artar",
+      "Önce artar sonra azalır",
+      "Önce azalır sonra artar"
     ],
-    "answer": 1,
-    "explain": "Her saat aralığı 30° → 3 · 30 = 90°"
+    "answer": 2,
+    "explain": "Güneş ışınları daha dik açıyla gelir."
   },
   "posted": {
     "2026-10-20": {
@@ -2052,6 +2052,13 @@
         "item": "v013",
         "media_id": "v_inbox_file~v2.7713608050372020276:SEND_TO_USER_INBOX",
         "at": "2026-11-29T18:00:27+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s050",
+        "media_id": "17930960256433985,18103867340537419",
+        "at": "2026-11-29T19:45:29+03:00",
+        "mode": "auto"
       }
     }
   },
