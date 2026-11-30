@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 44,
     "video": 41,
-    "story": 166,
+    "story": 167,
     "ad": 3,
     "tt_video": 42,
     "tt_carousel": 40
   },
   "last_story": {
-    "id": "s054",
+    "id": "s055",
     "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Kanın pıhtılaşmasında görev alan kan hücresi hangisidir?",
+    "subject": "Matematik",
+    "q": "5! kaçtır?",
     "options": [
-      "Alyuvar",
-      "Akyuvar",
-      "Trombosit",
-      "Plazma",
-      "Lenf"
+      "120",
+      "24",
+      "60",
+      "720",
+      "100"
     ],
-    "answer": 2,
-    "explain": "Trombositler (kan pulcukları)"
+    "answer": 0,
+    "explain": "5 · 4 · 3 · 2 · 1 = 120"
   },
   "posted": {
     "2026-10-21": {
@@ -2065,6 +2065,13 @@
         "item": "v014",
         "media_id": "v_inbox_file~v2.7714025585416194068:SEND_TO_USER_INBOX",
         "at": "2026-11-30T21:00:27+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s055",
+        "media_id": "17914295469310941,17910887898599628",
+        "at": "2026-11-30T22:15:25+03:00",
+        "mode": "auto"
       }
     }
   },
