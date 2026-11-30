@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 43,
     "video": 40,
-    "story": 163,
+    "story": 164,
     "ad": 3,
     "tt_video": 41,
     "tt_carousel": 39
   },
   "last_story": {
-    "id": "s051",
+    "id": "s052",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "Bir su molekülünde toplam kaç atom vardır?",
+    "subject": "Felsefe",
+    "q": "\"En yüksek iyi mutluluktur\" diyen ahlak görüşü hangisidir?",
     "options": [
-      "2",
-      "3",
-      "4",
-      "1",
-      "5"
+      "Hedonizm",
+      "Faydacılık",
+      "Egoizm",
+      "Eudaimonizm",
+      "Pozitivizm"
     ],
-    "answer": 1,
-    "explain": "2 hidrojen + 1 oksijen"
+    "answer": 3,
+    "explain": "Eudaimonizm (mutluluk ahlakı), Aristoteles"
   },
   "posted": {
-    "2026-10-20": {
-      "story1": {
-        "kind": "story",
-        "item": "s015",
-        "media_id": "18034732196890948,18119057251955541",
-        "at": "2026-10-20T10:45:30+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c005",
-        "media_id": "18110979800235502",
-        "at": "2026-10-20T12:00:46+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s016",
-        "media_id": "18110230766230426,18075916211751032",
-        "at": "2026-10-20T15:43:09+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v004",
-        "media_id": "17960345901248908",
-        "at": "2026-10-20T16:00:36+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v003",
-        "media_id": "v_inbox_file~v2.7698804414404036629:SEND_TO_USER_INBOX",
-        "at": "2026-10-20T20:35:51+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s017",
-        "media_id": "18115372586014896,18023819228939140",
-        "at": "2026-10-20T20:36:25+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c002",
-        "media_id": "p_inbox_url~v2.7698855248177219592:SEND_TO_USER_INBOX",
-        "at": "2026-10-20T23:51:49+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s018",
-        "media_id": "18128494012867924,18108156308268440",
-        "at": "2026-10-20T23:52:24+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-10-21": {
       "story1": {
         "kind": "story",
@@ -2071,6 +2017,15 @@
         "item": "s051",
         "media_id": "18119517761466141,18100158308468078",
         "at": "2026-11-29T22:15:28+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-11-30": {
+      "story1": {
+        "kind": "story",
+        "item": "s052",
+        "media_id": "18105487256633348,18084702425428411",
+        "at": "2026-11-30T10:45:29+03:00",
         "mode": "auto"
       }
     }
