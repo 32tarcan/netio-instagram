@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 45,
     "video": 41,
-    "story": 168,
+    "story": 169,
     "ad": 3,
     "tt_video": 42,
     "tt_carousel": 40
   },
   "last_story": {
-    "id": "s056",
+    "id": "s001",
     "exam": "TYT",
-    "subject": "Geometri",
-    "q": "Yarıçapı 3 birim olan çemberin çevresi kaçtır? (π = 3)",
+    "subject": "Matematik",
+    "q": "2³ + 2³ işleminin sonucu kaçtır?",
     "options": [
-      "9",
-      "18",
-      "27",
       "12",
-      "6"
+      "64",
+      "16",
+      "8",
+      "32"
     ],
-    "answer": 1,
-    "explain": "2 · π · r = 2 · 3 · 3 = 18"
+    "answer": 2,
+    "explain": "8 + 8 = 16"
   },
   "posted": {
     "2026-10-22": {
@@ -2040,6 +2040,13 @@
         "item": "c003",
         "media_id": "18109846141982641",
         "at": "2026-12-01T12:00:40+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s001",
+        "media_id": "18112438097218660,17976464391184754",
+        "at": "2026-12-01T14:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
