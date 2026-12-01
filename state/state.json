@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 45,
     "video": 42,
-    "story": 169,
+    "story": 170,
     "ad": 3,
     "tt_video": 43,
     "tt_carousel": 40
   },
   "last_story": {
-    "id": "s001",
+    "id": "s002",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "2³ + 2³ işleminin sonucu kaçtır?",
+    "subject": "Biyoloji",
+    "q": "Kanda oksijen taşıyan protein hangisidir?",
     "options": [
-      "12",
-      "64",
-      "16",
-      "8",
-      "32"
+      "İnsülin",
+      "Hemoglobin",
+      "Keratin",
+      "Pepsin",
+      "Kolajen"
     ],
-    "answer": 2,
-    "explain": "8 + 8 = 16"
+    "answer": 1,
+    "explain": "Hemoglobin alyuvarlarda oksijen taşır."
   },
   "posted": {
     "2026-10-22": {
@@ -2059,6 +2059,13 @@
         "item": "v001",
         "media_id": "v_inbox_file~v2.7714350241759152134:SEND_TO_USER_INBOX",
         "at": "2026-12-01T18:00:26+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s002",
+        "media_id": "18013247711780111,18129831916927264",
+        "at": "2026-12-01T19:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
