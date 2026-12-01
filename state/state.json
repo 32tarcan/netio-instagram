@@ -2,74 +2,27 @@
   "pointers": {
     "carousel": 44,
     "video": 41,
-    "story": 167,
+    "story": 168,
     "ad": 3,
     "tt_video": 42,
     "tt_carousel": 40
   },
   "last_story": {
-    "id": "s055",
+    "id": "s056",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "5! kaçtır?",
+    "subject": "Geometri",
+    "q": "Yarıçapı 3 birim olan çemberin çevresi kaçtır? (π = 3)",
     "options": [
-      "120",
-      "24",
-      "60",
-      "720",
-      "100"
+      "9",
+      "18",
+      "27",
+      "12",
+      "6"
     ],
-    "answer": 0,
-    "explain": "5 · 4 · 3 · 2 · 1 = 120"
+    "answer": 1,
+    "explain": "2 · π · r = 2 · 3 · 3 = 18"
   },
   "posted": {
-    "2026-10-21": {
-      "story1": {
-        "kind": "story",
-        "item": "s019",
-        "media_id": "18113110784134110,17974090353150577",
-        "at": "2026-10-21T10:45:30+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v005",
-        "media_id": "18168922759413437",
-        "at": "2026-10-21T16:05:25+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s020",
-        "media_id": "18157251997520210,18113561215846428",
-        "at": "2026-10-21T16:05:54+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c006",
-        "media_id": "18142382593721887",
-        "at": "2026-10-21T16:06:36+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c003",
-        "media_id": "p_inbox_url~v2.7699182740012468232:SEND_TO_USER_INBOX",
-        "at": "2026-10-21T21:01:38+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s021",
-        "media_id": "18370630246209607,18109767737629217",
-        "at": "2026-10-21T21:02:09+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v004",
-        "media_id": "v_inbox_file~v2.7699182556390049800:SEND_TO_USER_INBOX",
-        "at": "2026-10-21T21:02:37+03:00"
-      }
-    },
     "2026-10-22": {
       "story1": {
         "kind": "story",
@@ -2071,6 +2024,15 @@
         "item": "s055",
         "media_id": "17914295469310941,17910887898599628",
         "at": "2026-11-30T22:15:25+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-01": {
+      "story1": {
+        "kind": "story",
+        "item": "s056",
+        "media_id": "18181784704453055,18030912881743103",
+        "at": "2026-12-01T10:45:30+03:00",
         "mode": "auto"
       }
     }
