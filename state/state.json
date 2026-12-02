@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 46,
     "video": 43,
-    "story": 174,
+    "story": 175,
     "ad": 3,
     "tt_video": 44,
     "tt_carousel": 42
   },
   "last_story": {
-    "id": "s006",
+    "id": "s007",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "En elektronegatif element hangisidir?",
+    "subject": "Coğrafya",
+    "q": "Tamamı Türkiye'de olan en uzun akarsu hangisidir?",
     "options": [
-      "Oksijen",
-      "Klor",
-      "Flor",
-      "Azot",
-      "Sodyum"
+      "Fırat",
+      "Sakarya",
+      "Kızılırmak",
+      "Dicle",
+      "Yeşilırmak"
     ],
     "answer": 2,
-    "explain": "Flor (F) en elektronegatif elementtir."
+    "explain": "Kızılırmak Türkiye'de doğup Türkiye'de denize dökülür."
   },
   "posted": {
     "2026-10-25": {
@@ -2092,6 +2092,13 @@
         "item": "v002",
         "media_id": "v_inbox_file~v2.7714765122207680564:SEND_TO_USER_INBOX",
         "at": "2026-12-02T21:00:28+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s007",
+        "media_id": "18137865100861130,18002367792020719",
+        "at": "2026-12-02T22:15:29+03:00",
+        "mode": "auto"
       }
     }
   },
