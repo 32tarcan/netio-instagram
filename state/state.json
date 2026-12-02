@@ -2,61 +2,27 @@
   "pointers": {
     "carousel": 45,
     "video": 42,
-    "story": 171,
+    "story": 172,
     "ad": 3,
     "tt_video": 43,
     "tt_carousel": 41
   },
   "last_story": {
-    "id": "s003",
+    "id": "s004",
     "exam": "TYT",
-    "subject": "Türkçe",
-    "q": "Hangisi bir bağlaçtır?",
+    "subject": "Tarih",
+    "q": "Cumhuriyet hangi yıl ilan edildi?",
     "options": [
-      "güzel",
-      "koşmak",
-      "ve",
-      "hızlıca",
-      "kitap"
+      "1920",
+      "1922",
+      "1924",
+      "1923",
+      "1921"
     ],
-    "answer": 2,
-    "explain": "\"ve\" sözcükleri ve cümleleri bağlar."
+    "answer": 3,
+    "explain": "29 Ekim 1923"
   },
   "posted": {
-    "2026-10-22": {
-      "story1": {
-        "kind": "story",
-        "item": "s022",
-        "media_id": "18640844302039130,17878137438651395",
-        "at": "2026-10-22T11:43:57+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c007",
-        "media_id": "18117316312824634",
-        "at": "2026-10-22T12:00:47+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s023",
-        "media_id": "18117574367104368,18097267214423047",
-        "at": "2026-10-22T17:53:57+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v006",
-        "media_id": "18139873888724528",
-        "at": "2026-10-22T17:54:37+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v005",
-        "media_id": "v_inbox_file~v2.7699506606033242132:SEND_TO_USER_INBOX",
-        "at": "2026-10-22T18:00:30+03:00"
-      }
-    },
     "2026-10-25": {
       "noon": {
         "kind": "ad",
@@ -2078,6 +2044,15 @@
         "item": "s003",
         "media_id": "18084365555535276,18000931241834649",
         "at": "2026-12-01T22:15:34+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-02": {
+      "story1": {
+        "kind": "story",
+        "item": "s004",
+        "media_id": "17954602401349255,17955706986347492",
+        "at": "2026-12-02T10:45:29+03:00",
         "mode": "auto"
       }
     }
