@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 47,
     "video": 43,
-    "story": 176,
+    "story": 177,
     "ad": 3,
     "tt_video": 44,
     "tt_carousel": 42
   },
   "last_story": {
-    "id": "s008",
-    "exam": "AYT",
-    "subject": "Edebiyat",
-    "q": "\"Safahat\" kimin eseridir?",
+    "id": "s009",
+    "exam": "TYT",
+    "subject": "Matematik",
+    "q": "%20'si 30 olan sayı kaçtır?",
     "options": [
-      "Mehmet Âkif Ersoy",
-      "Tevfik Fikret",
-      "Yahya Kemal",
-      "Namık Kemal",
-      "Ziya Paşa"
+      "120",
+      "150",
+      "60",
+      "180",
+      "200"
     ],
-    "answer": 0,
-    "explain": "Safahat, Mehmet Âkif Ersoy'un şiirlerini topladığı eserdir."
+    "answer": 1,
+    "explain": "30 ÷ 0,2 = 150"
   },
   "posted": {
     "2026-10-25": {
@@ -2114,6 +2114,13 @@
         "item": "c005",
         "media_id": "18139160704660219",
         "at": "2026-12-03T12:00:41+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s009",
+        "media_id": "18657504022004994,18124859953956426",
+        "at": "2026-12-03T14:45:25+03:00",
+        "mode": "auto"
       }
     }
   },
