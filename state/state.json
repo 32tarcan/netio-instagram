@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 47,
     "video": 44,
-    "story": 177,
+    "story": 178,
     "ad": 3,
-    "tt_video": 44,
+    "tt_video": 45,
     "tt_carousel": 42
   },
   "last_story": {
-    "id": "s009",
+    "id": "s010",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "%20'si 30 olan sayı kaçtır?",
+    "subject": "Geometri",
+    "q": "Bir kenarı 5 birim olan karenin alanı kaçtır?",
     "options": [
-      "120",
-      "150",
-      "60",
-      "180",
-      "200"
+      "20",
+      "10",
+      "25",
+      "15",
+      "30"
     ],
-    "answer": 1,
-    "explain": "30 ÷ 0,2 = 150"
+    "answer": 2,
+    "explain": "5 · 5 = 25 birimkare"
   },
   "posted": {
     "2026-10-25": {
@@ -2127,6 +2127,19 @@
         "item": "v002",
         "media_id": "17978276664220508",
         "at": "2026-12-03T16:01:23+03:00"
+      },
+      "tt1": {
+        "kind": "tt_video",
+        "item": "v003",
+        "media_id": "v_inbox_file~v2.7715102540677318676:SEND_TO_USER_INBOX",
+        "at": "2026-12-03T18:39:56+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s010",
+        "media_id": "18224368072355416,17906008341379109",
+        "at": "2026-12-03T19:45:26+03:00",
+        "mode": "auto"
       }
     }
   },
