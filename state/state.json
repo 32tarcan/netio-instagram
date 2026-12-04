@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 48,
     "video": 45,
-    "story": 181,
+    "story": 182,
     "ad": 3,
     "tt_video": 45,
     "tt_carousel": 44
   },
   "last_story": {
-    "id": "s013",
+    "id": "s014",
     "exam": "TYT",
-    "subject": "Fizik",
-    "q": "Dünya'da yerçekimi ivmesi yaklaşık kaç m/s²'dir?",
+    "subject": "Kimya",
+    "q": "NaCl'nin günlük hayattaki adı nedir?",
     "options": [
-      "9,8",
-      "1,6",
-      "3,7",
-      "24,8",
-      "5,5"
+      "Kireç",
+      "Sofra tuzu",
+      "Çamaşır sodası",
+      "Karbonat",
+      "Çamaşır suyu"
     ],
-    "answer": 0,
-    "explain": "Yaklaşık 9,8 m/s² (sorularda çoğu zaman 10 alınır)."
+    "answer": 1,
+    "explain": "NaCl: sodyum klorür, yani sofra tuzu."
   },
   "posted": {
     "2026-10-25": {
@@ -2187,6 +2187,13 @@
         "item": "c002",
         "media_id": "p_inbox_url~v2.7715463540383074310:SEND_TO_USER_INBOX",
         "at": "2026-12-04T18:00:11+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s014",
+        "media_id": "18101238437389211,18157502599536645",
+        "at": "2026-12-04T19:45:31+03:00",
+        "mode": "auto"
       }
     }
   },
