@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 47,
     "video": 45,
-    "story": 180,
+    "story": 181,
     "ad": 3,
     "tt_video": 45,
     "tt_carousel": 43
   },
   "last_story": {
-    "id": "s012",
+    "id": "s013",
     "exam": "TYT",
-    "subject": "Felsefe",
-    "q": "\"Tabula rasa\" hangi düşünürle özdeşleşir?",
+    "subject": "Fizik",
+    "q": "Dünya'da yerçekimi ivmesi yaklaşık kaç m/s²'dir?",
     "options": [
-      "Platon",
-      "John Locke",
-      "Kant",
-      "Descartes",
-      "Hegel"
+      "9,8",
+      "1,6",
+      "3,7",
+      "24,8",
+      "5,5"
     ],
-    "answer": 1,
-    "explain": "Locke: zihin doğuşta boş bir levhadır."
+    "answer": 0,
+    "explain": "Yaklaşık 9,8 m/s² (sorularda çoğu zaman 10 alınır)."
   },
   "posted": {
     "2026-10-25": {
@@ -2168,6 +2168,13 @@
         "item": "v003",
         "media_id": "18130023875029306",
         "at": "2026-12-04T12:00:37+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s013",
+        "media_id": "18138567376656848,18656883373055583",
+        "at": "2026-12-04T14:45:27+03:00",
+        "mode": "auto"
       }
     }
   },
