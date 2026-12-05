@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 49,
     "video": 45,
-    "story": 184,
+    "story": 185,
     "ad": 3,
     "tt_video": 46,
     "tt_carousel": 44
   },
   "last_story": {
-    "id": "s016",
+    "id": "s017",
     "exam": "TYT",
-    "subject": "Türkçe",
-    "q": "Hangisinde yazım yanlışı vardır?",
+    "subject": "Matematik",
+    "q": "Hangisi asal sayı değildir?",
     "options": [
-      "Herkes geldi.",
-      "Birşey söyle.",
-      "Hiçbir şey olmadı.",
-      "Her şey yolunda.",
-      "Hiç kimse aramadı."
+      "2",
+      "13",
+      "21",
+      "17",
+      "11"
     ],
-    "answer": 1,
-    "explain": "Doğrusu ayrı yazılır: \"bir şey\""
+    "answer": 2,
+    "explain": "21 = 3 · 7"
   },
   "posted": {
     "2026-10-26": {
@@ -2175,6 +2175,13 @@
         "item": "c007",
         "media_id": "18161584798522014",
         "at": "2026-12-05T12:00:42+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s017",
+        "media_id": "18038236013911287,18395330587237593",
+        "at": "2026-12-05T14:45:29+03:00",
+        "mode": "auto"
       }
     }
   },
