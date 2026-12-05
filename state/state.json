@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 49,
     "video": 46,
-    "story": 185,
+    "story": 186,
     "ad": 3,
     "tt_video": 47,
     "tt_carousel": 44
   },
   "last_story": {
-    "id": "s017",
+    "id": "s018",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "Hangisi asal sayı değildir?",
+    "subject": "Coğrafya",
+    "q": "Türkiye'nin en büyük gölü hangisidir?",
     "options": [
-      "2",
-      "13",
-      "21",
-      "17",
-      "11"
+      "Tuz Gölü",
+      "Van Gölü",
+      "Beyşehir Gölü",
+      "Eğirdir Gölü",
+      "İznik Gölü"
     ],
-    "answer": 2,
-    "explain": "21 = 3 · 7"
+    "answer": 1,
+    "explain": "Van Gölü Türkiye'nin en büyük gölüdür."
   },
   "posted": {
     "2026-10-26": {
@@ -2194,6 +2194,13 @@
         "item": "v005",
         "media_id": "v_inbox_file~v2.7715834431327733781:SEND_TO_USER_INBOX",
         "at": "2026-12-05T18:00:26+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s018",
+        "media_id": "18122316085813679,17974143423195888",
+        "at": "2026-12-05T19:45:32+03:00",
+        "mode": "auto"
       }
     }
   },
