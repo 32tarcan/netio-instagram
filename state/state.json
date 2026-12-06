@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 49,
     "video": 46,
-    "story": 187,
+    "story": 188,
     "ad": 3,
     "tt_video": 47,
     "tt_carousel": 45
   },
   "last_story": {
-    "id": "s019",
-    "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Hangi baz DNA'da bulunmaz?",
+    "id": "s020",
+    "exam": "AYT",
+    "subject": "Edebiyat",
+    "q": "İlk yerli tiyatro eseri hangisidir?",
     "options": [
-      "Adenin",
-      "Guanin",
-      "Urasil",
-      "Timin",
-      "Sitozin"
+      "Vatan yahut Silistre",
+      "Şair Evlenmek",
+      "Zavallı Çocuk",
+      "Akif Bey",
+      "Zoraki Tabip"
     ],
-    "answer": 2,
-    "explain": "Urasil RNA'da bulunur, DNA'da bulunmaz."
+    "answer": 1,
+    "explain": "Şinasi'nin Şair Evlenmek'i (1860)."
   },
   "posted": {
-    "2026-10-26": {
-      "story1": {
-        "kind": "story",
-        "item": "s027",
-        "media_id": "18138482194733784,18489868252129626",
-        "at": "2026-10-26T10:45:27+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c009",
-        "media_id": "18151234333481609",
-        "at": "2026-10-26T12:00:53+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s028",
-        "media_id": "18249441547311319,18152519284538652",
-        "at": "2026-10-26T14:45:29+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v007",
-        "media_id": "18413612611092144",
-        "at": "2026-10-26T16:00:38+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v007",
-        "media_id": "v_inbox_file~v2.7700991170612332565:SEND_TO_USER_INBOX",
-        "at": "2026-10-26T18:00:28+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s029",
-        "media_id": "18114525685852765,17886833697688146",
-        "at": "2026-10-26T19:45:27+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c005",
-        "media_id": "p_inbox_url~v2.7701037344945866773:SEND_TO_USER_INBOX",
-        "at": "2026-10-26T21:00:11+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s030",
-        "media_id": "18045564755821161,18026878229921539",
-        "at": "2026-10-26T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-10-27": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s019",
         "media_id": "17981676261152458,18124401298945584",
         "at": "2026-12-05T22:15:27+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-06": {
+      "story1": {
+        "kind": "story",
+        "item": "s020",
+        "media_id": "17921878809536581,17946893763095992",
+        "at": "2026-12-06T10:45:31+03:00",
         "mode": "auto"
       }
     }
