@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 49,
     "video": 47,
-    "story": 188,
+    "story": 189,
     "ad": 3,
     "tt_video": 47,
     "tt_carousel": 45
   },
   "last_story": {
-    "id": "s020",
-    "exam": "AYT",
-    "subject": "Edebiyat",
-    "q": "İlk yerli tiyatro eseri hangisidir?",
+    "id": "s021",
+    "exam": "TYT",
+    "subject": "Fizik",
+    "q": "\"kWh\" hangi büyüklüğün birimidir?",
     "options": [
-      "Vatan yahut Silistre",
-      "Şair Evlenmek",
-      "Zavallı Çocuk",
-      "Akif Bey",
-      "Zoraki Tabip"
+      "Güç",
+      "Kuvvet",
+      "Akım",
+      "Enerji",
+      "Gerilim"
     ],
-    "answer": 1,
-    "explain": "Şinasi'nin Şair Evlenmek'i (1860)."
+    "answer": 3,
+    "explain": "kWh, güç × zaman yani enerji birimidir."
   },
   "posted": {
     "2026-10-27": {
@@ -2175,6 +2175,13 @@
         "item": "v005",
         "media_id": "17931190494434751",
         "at": "2026-12-06T12:00:37+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s021",
+        "media_id": "18096001544212668,18078717644773442",
+        "at": "2026-12-06T14:45:32+03:00",
+        "mode": "auto"
       }
     }
   },
