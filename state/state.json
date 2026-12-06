@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 50,
     "video": 47,
-    "story": 190,
+    "story": 191,
     "ad": 3,
     "tt_video": 48,
     "tt_carousel": 46
   },
   "last_story": {
-    "id": "s022",
+    "id": "s023",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "x + 3 = 2x − 5 ise x kaçtır?",
+    "subject": "Kimya",
+    "q": "25 °C'de pH değeri 7'den büyük olan çözelti nasıldır?",
     "options": [
-      "8",
-      "2",
-      "−2",
-      "5",
-      "−8"
+      "Asidik",
+      "Nötr",
+      "Bazik",
+      "Tuzlu",
+      "Kuvvetli asidik"
     ],
-    "answer": 0,
-    "explain": "3 + 5 = 2x − x → x = 8"
+    "answer": 2,
+    "explain": "pH > 7 → bazik"
   },
   "posted": {
     "2026-10-27": {
@@ -2207,6 +2207,13 @@
         "item": "v006",
         "media_id": "v_inbox_file~v2.7716252094939990068:SEND_TO_USER_INBOX",
         "at": "2026-12-06T21:00:28+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s023",
+        "media_id": "18142115137655725,18065285702798443",
+        "at": "2026-12-06T22:15:28+03:00",
+        "mode": "auto"
       }
     }
   },
