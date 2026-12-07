@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 51,
     "video": 48,
-    "story": 193,
+    "story": 194,
     "ad": 3,
     "tt_video": 49,
     "tt_carousel": 46
   },
   "last_story": {
-    "id": "s025",
+    "id": "s026",
     "exam": "TYT",
-    "subject": "Tarih",
-    "q": "TBMM hangi tarihte açıldı?",
+    "subject": "Geometri",
+    "q": "Bir üçgenin dış açıları toplamı kaç derecedir?",
     "options": [
-      "29 Ekim 1923",
-      "19 Mayıs 1919",
-      "23 Nisan 1920",
-      "30 Ağustos 1922",
-      "24 Temmuz 1923"
+      "360°",
+      "180°",
+      "270°",
+      "540°",
+      "720°"
     ],
-    "answer": 2,
-    "explain": "23 Nisan 1920"
+    "answer": 0,
+    "explain": "Her çokgende dış açılar toplamı 360°'dir."
   },
   "posted": {
     "2026-10-28": {
@@ -2194,6 +2194,13 @@
         "item": "v007",
         "media_id": "v_inbox_file~v2.7716576809148499975:SEND_TO_USER_INBOX",
         "at": "2026-12-07T18:00:29+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s026",
+        "media_id": "18133843960899624,18209323888342168",
+        "at": "2026-12-07T19:45:29+03:00",
+        "mode": "auto"
       }
     }
   },
