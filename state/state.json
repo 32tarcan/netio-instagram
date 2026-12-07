@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 51,
     "video": 48,
-    "story": 194,
+    "story": 195,
     "ad": 3,
     "tt_video": 49,
     "tt_carousel": 47
   },
   "last_story": {
-    "id": "s026",
+    "id": "s027",
     "exam": "TYT",
-    "subject": "Geometri",
-    "q": "Bir üçgenin dış açıları toplamı kaç derecedir?",
+    "subject": "Biyoloji",
+    "q": "Fotosentez hangi organelde gerçekleşir?",
     "options": [
-      "360°",
-      "180°",
-      "270°",
-      "540°",
-      "720°"
+      "Mitokondri",
+      "Kloroplast",
+      "Ribozom",
+      "Sentrozom",
+      "Golgi"
     ],
-    "answer": 0,
-    "explain": "Her çokgende dış açılar toplamı 360°'dir."
+    "answer": 1,
+    "explain": "Kloroplast"
   },
   "posted": {
     "2026-10-28": {
@@ -2207,6 +2207,13 @@
         "item": "c005",
         "media_id": "p_inbox_url~v2.7716623104252069896:SEND_TO_USER_INBOX",
         "at": "2026-12-07T21:00:12+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s027",
+        "media_id": "17879821032637392,18364313020217758",
+        "at": "2026-12-07T22:15:28+03:00",
+        "mode": "auto"
       }
     }
   },
