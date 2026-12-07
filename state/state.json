@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 50,
     "video": 47,
-    "story": 191,
+    "story": 192,
     "ad": 3,
     "tt_video": 48,
     "tt_carousel": 46
   },
   "last_story": {
-    "id": "s023",
+    "id": "s024",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "25 °C'de pH değeri 7'den büyük olan çözelti nasıldır?",
+    "subject": "Felsefe",
+    "q": "\"Bildiğim tek şey, hiçbir şey bilmediğimdir.\" sözü kime atfedilir?",
     "options": [
-      "Asidik",
-      "Nötr",
-      "Bazik",
-      "Tuzlu",
-      "Kuvvetli asidik"
+      "Sokrates",
+      "Aristoteles",
+      "Thales",
+      "Herakleitos",
+      "Pisagor"
     ],
-    "answer": 2,
-    "explain": "pH > 7 → bazik"
+    "answer": 0,
+    "explain": "Sokrates'e atfedilir."
   },
   "posted": {
-    "2026-10-27": {
-      "story1": {
-        "kind": "story",
-        "item": "s031",
-        "media_id": "18169877962474984,18143968480606795",
-        "at": "2026-10-27T10:45:24+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v008",
-        "media_id": "18128394073873541",
-        "at": "2026-10-27T12:00:38+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s032",
-        "media_id": "17965329738244583,17988676994878377",
-        "at": "2026-10-27T14:45:30+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c010",
-        "media_id": "18099065003648476",
-        "at": "2026-10-27T16:00:39+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c006",
-        "media_id": "p_inbox_url~v2.7701362288804153345:SEND_TO_USER_INBOX",
-        "at": "2026-10-27T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s033",
-        "media_id": "17962410857999834,17970098120966229",
-        "at": "2026-10-27T19:45:24+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v008",
-        "media_id": "v_inbox_file~v2.7701408536492050433:SEND_TO_USER_INBOX",
-        "at": "2026-10-27T21:00:27+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s034",
-        "media_id": "18098518694200626,17961813483248354",
-        "at": "2026-10-27T22:15:31+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-10-28": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s023",
         "media_id": "18142115137655725,18065285702798443",
         "at": "2026-12-06T22:15:28+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-07": {
+      "story1": {
+        "kind": "story",
+        "item": "s024",
+        "media_id": "18132326191882411,17914190202576129",
+        "at": "2026-12-07T10:45:28+03:00",
         "mode": "auto"
       }
     }
