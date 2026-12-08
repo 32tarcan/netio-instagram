@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 51,
     "video": 48,
-    "story": 195,
+    "story": 196,
     "ad": 3,
     "tt_video": 49,
     "tt_carousel": 47
   },
   "last_story": {
-    "id": "s027",
+    "id": "s028",
     "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Fotosentez hangi organelde gerçekleşir?",
+    "subject": "Türkçe",
+    "q": "\"Kitaplık\" sözcüğündeki \"-lık\" ne tür bir ektir?",
     "options": [
-      "Mitokondri",
-      "Kloroplast",
-      "Ribozom",
-      "Sentrozom",
-      "Golgi"
+      "Çekim eki",
+      "Yapım eki",
+      "Hâl eki",
+      "İyelik eki",
+      "Bağlaç"
     ],
     "answer": 1,
-    "explain": "Kloroplast"
+    "explain": "Yeni bir sözcük türettiği için yapım ekidir."
   },
   "posted": {
-    "2026-10-28": {
-      "story1": {
-        "kind": "story",
-        "item": "s035",
-        "media_id": "17971247151154021,18120848347962411",
-        "at": "2026-10-28T10:45:31+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c011",
-        "media_id": "18207138745373953",
-        "at": "2026-10-28T12:00:40+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s036",
-        "media_id": "17878418427636684,18180036151443283",
-        "at": "2026-10-28T14:45:28+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v009",
-        "media_id": "18144140611522583",
-        "at": "2026-10-28T16:00:52+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v009",
-        "media_id": "v_inbox_file~v2.7701733415552387093:SEND_TO_USER_INBOX",
-        "at": "2026-10-28T18:00:28+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s037",
-        "media_id": "18121833529985617,18102332519640519",
-        "at": "2026-10-28T19:45:30+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c007",
-        "media_id": "p_inbox_url~v2.7701779815343228949:SEND_TO_USER_INBOX",
-        "at": "2026-10-28T21:00:13+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s038",
-        "media_id": "18169402420497221,18033990908677340",
-        "at": "2026-10-28T22:15:27+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-10-29": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s027",
         "media_id": "17879821032637392,18364313020217758",
         "at": "2026-12-07T22:15:28+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-08": {
+      "story1": {
+        "kind": "story",
+        "item": "s028",
+        "media_id": "17914893564305051,18151529827595391",
+        "at": "2026-12-08T10:45:32+03:00",
         "mode": "auto"
       }
     }
