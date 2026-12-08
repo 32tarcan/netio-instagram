@@ -1,26 +1,26 @@
 {
   "pointers": {
-    "carousel": 51,
+    "carousel": 52,
     "video": 49,
-    "story": 197,
+    "story": 198,
     "ad": 3,
     "tt_video": 49,
-    "tt_carousel": 47
+    "tt_carousel": 48
   },
   "last_story": {
-    "id": "s029",
+    "id": "s030",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "|−7| + |3| kaçtır?",
+    "subject": "Coğrafya",
+    "q": "Maki bitki örtüsü hangi iklime aittir?",
     "options": [
-      "−4",
-      "4",
-      "10",
-      "−10",
-      "21"
+      "Karadeniz",
+      "Akdeniz",
+      "Karasal",
+      "Çöl",
+      "Muson"
     ],
-    "answer": 2,
-    "explain": "7 + 3 = 10"
+    "answer": 1,
+    "explain": "Maki, Akdeniz ikliminin bitki örtüsüdür."
   },
   "posted": {
     "2026-10-29": {
@@ -2181,6 +2181,25 @@
         "item": "s029",
         "media_id": "18225398881353402,18081122054448571",
         "at": "2026-12-08T14:45:28+03:00",
+        "mode": "auto"
+      },
+      "afternoon": {
+        "kind": "carousel",
+        "item": "c010",
+        "media_id": "17962258608291959",
+        "at": "2026-12-08T18:37:23+03:00"
+      },
+      "tt1": {
+        "kind": "tt_carousel",
+        "item": "c006",
+        "media_id": "p_inbox_url~v2.7716957531687389185:SEND_TO_USER_INBOX",
+        "at": "2026-12-08T18:37:38+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s030",
+        "media_id": "17873053455659179,17870102049676210",
+        "at": "2026-12-08T19:45:28+03:00",
         "mode": "auto"
       }
     }
