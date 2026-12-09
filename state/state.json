@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 53,
     "video": 50,
-    "story": 200,
+    "story": 201,
     "ad": 3,
     "tt_video": 51,
     "tt_carousel": 48
   },
   "last_story": {
-    "id": "s032",
-    "exam": "AYT",
-    "subject": "Edebiyat",
-    "q": "\"Kuyucaklı Yusuf\" romanının yazarı kimdir?",
+    "id": "s033",
+    "exam": "TYT",
+    "subject": "Kimya",
+    "q": "Atom numarası neyi gösterir?",
     "options": [
-      "Orhan Kemal",
-      "Sabahattin Ali",
-      "Yaşar Kemal",
-      "Peyami Safa",
-      "Ahmet Hamdi Tanpınar"
+      "Kütle numarasını",
+      "Nötron sayısını",
+      "Katman sayısını",
+      "Proton sayısını",
+      "Elektron ilgisini"
     ],
-    "answer": 1,
-    "explain": "Sabahattin Ali"
+    "answer": 3,
+    "explain": "Atom numarası = proton sayısı"
   },
   "posted": {
     "2026-10-30": {
@@ -2187,6 +2187,13 @@
         "item": "v009",
         "media_id": "v_inbox_file~v2.7717318968679532552:SEND_TO_USER_INBOX",
         "at": "2026-12-09T18:00:26+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s033",
+        "media_id": "18652532209053933,17917965183665241",
+        "at": "2026-12-09T19:45:33+03:00",
+        "mode": "auto"
       }
     }
   },
