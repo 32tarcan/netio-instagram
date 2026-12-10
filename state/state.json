@@ -1,82 +1,28 @@
 {
   "pointers": {
     "carousel": 53,
-    "video": 50,
-    "story": 202,
+    "video": 51,
+    "story": 203,
     "ad": 3,
     "tt_video": 51,
     "tt_carousel": 49
   },
   "last_story": {
-    "id": "s034",
+    "id": "s035",
     "exam": "TYT",
-    "subject": "Tarih",
-    "q": "İstanbul hangi yıl fethedildi?",
+    "subject": "Matematik",
+    "q": "Bir sayının 3 katının 4 fazlası 19'dur. Sayı kaçtır?",
     "options": [
-      "1071",
-      "1299",
-      "1453",
-      "1517",
-      "1402"
+      "5",
+      "6",
+      "4",
+      "7",
+      "3"
     ],
-    "answer": 2,
-    "explain": "1453, Fatih Sultan Mehmet"
+    "answer": 0,
+    "explain": "3x + 4 = 19 → x = 5"
   },
   "posted": {
-    "2026-10-30": {
-      "story1": {
-        "kind": "story",
-        "item": "s043",
-        "media_id": "18131284541496984,18116304785043951",
-        "at": "2026-10-30T10:45:25+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c013",
-        "media_id": "18119641211076602",
-        "at": "2026-10-30T12:00:50+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s044",
-        "media_id": "18110745920136093,17941459737381018",
-        "at": "2026-10-30T14:45:29+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v011",
-        "media_id": "17963131989000111",
-        "at": "2026-10-30T16:00:37+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v011",
-        "media_id": "v_inbox_file~v2.7702475443068340225:SEND_TO_USER_INBOX",
-        "at": "2026-10-30T18:00:27+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s045",
-        "media_id": "17930013507180769,18013857716968081",
-        "at": "2026-10-30T19:45:29+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c009",
-        "media_id": "p_inbox_url~v2.7702521937457301511:SEND_TO_USER_INBOX",
-        "at": "2026-10-30T21:00:11+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s046",
-        "media_id": "18133153966759018,17930209593182833",
-        "at": "2026-10-30T22:15:34+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-10-31": {
       "story1": {
         "kind": "story",
@@ -2207,6 +2153,21 @@
         "media_id": "18124677782472702,17870529867680692",
         "at": "2026-12-09T22:15:32+03:00",
         "mode": "auto"
+      }
+    },
+    "2026-12-10": {
+      "story1": {
+        "kind": "story",
+        "item": "s035",
+        "media_id": "18138830416664795,17953610364360813",
+        "at": "2026-12-10T11:37:01+03:00",
+        "mode": "manual"
+      },
+      "noon": {
+        "kind": "video",
+        "item": "v009",
+        "media_id": "18210708100373183",
+        "at": "2026-12-10T12:00:36+03:00"
       }
     }
   },
