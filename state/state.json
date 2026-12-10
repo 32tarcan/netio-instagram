@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 54,
     "video": 51,
-    "story": 204,
+    "story": 205,
     "ad": 3,
     "tt_video": 51,
     "tt_carousel": 50
   },
   "last_story": {
-    "id": "s036",
+    "id": "s037",
     "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "İnsanın vücut hücrelerinde kaç kromozom bulunur?",
+    "subject": "Türkçe",
+    "q": "Hangisi bir zamirdir?",
     "options": [
-      "23",
-      "44",
-      "46",
-      "48",
-      "92"
+      "güzel",
+      "koşu",
+      "biz",
+      "hızla",
+      "ve"
     ],
     "answer": 2,
-    "explain": "2n = 46"
+    "explain": "\"biz\" kişi zamiridir."
   },
   "posted": {
     "2026-10-31": {
@@ -2187,6 +2187,13 @@
         "item": "c008",
         "media_id": "p_inbox_url~v2.7717690003224152070:SEND_TO_USER_INBOX",
         "at": "2026-12-10T18:00:23+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s037",
+        "media_id": "18100857179457003,18127367968990371",
+        "at": "2026-12-10T19:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
