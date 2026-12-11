@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 55,
     "video": 52,
-    "story": 209,
+    "story": 210,
     "ad": 3,
     "tt_video": 53,
     "tt_carousel": 51
   },
   "last_story": {
-    "id": "s041",
+    "id": "s042",
     "exam": "TYT",
-    "subject": "Coğrafya",
-    "q": "Türkiye'de en çok yağış alan bölge hangisidir?",
+    "subject": "Kimya",
+    "q": "Hangisi bir soygazdır?",
     "options": [
-      "İç Anadolu",
-      "Güneydoğu Anadolu",
-      "Karadeniz",
-      "Ege",
-      "Akdeniz"
+      "Azot",
+      "Neon",
+      "Oksijen",
+      "Klor",
+      "Hidrojen"
     ],
-    "answer": 2,
-    "explain": "Karadeniz Bölgesi"
+    "answer": 1,
+    "explain": "Neon 8A grubundadır."
   },
   "posted": {
     "2026-11-01": {
@@ -2200,6 +2200,13 @@
         "item": "c009",
         "media_id": "p_inbox_url~v2.7718107535266187270:SEND_TO_USER_INBOX",
         "at": "2026-12-11T21:00:11+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s042",
+        "media_id": "18132258463849587,18125197567963637",
+        "at": "2026-12-11T22:15:32+03:00",
+        "mode": "auto"
       }
     }
   },
