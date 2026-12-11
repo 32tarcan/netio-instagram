@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 54,
     "video": 51,
-    "story": 206,
+    "story": 207,
     "ad": 3,
     "tt_video": 52,
     "tt_carousel": 50
   },
   "last_story": {
-    "id": "s038",
+    "id": "s039",
     "exam": "TYT",
-    "subject": "Felsefe",
-    "q": "Kritisizm (eleştirel felsefe) akımının kurucusu kimdir?",
+    "subject": "Geometri",
+    "q": "Eşkenar üçgenin bir iç açısı kaç derecedir?",
     "options": [
-      "Hume",
-      "Kant",
-      "Locke",
-      "Comte",
-      "Descartes"
+      "45°",
+      "90°",
+      "120°",
+      "60°",
+      "30°"
     ],
-    "answer": 1,
-    "explain": "Immanuel Kant"
+    "answer": 3,
+    "explain": "180 ÷ 3 = 60°"
   },
   "posted": {
-    "2026-10-31": {
-      "story1": {
-        "kind": "story",
-        "item": "s047",
-        "media_id": "18113512133166231,18157611601522040",
-        "at": "2026-10-31T10:45:28+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v012",
-        "media_id": "18024303752722205",
-        "at": "2026-10-31T12:01:23+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s048",
-        "media_id": "18154637281531667,18104358059380168",
-        "at": "2026-10-31T14:45:27+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c014",
-        "media_id": "18225618517327605",
-        "at": "2026-10-31T16:00:42+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c010",
-        "media_id": "p_inbox_url~v2.7702846556907374612:SEND_TO_USER_INBOX",
-        "at": "2026-10-31T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s049",
-        "media_id": "18025623542869612,18107266346201212",
-        "at": "2026-10-31T19:45:30+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v012",
-        "media_id": "v_inbox_file~v2.7702893130416195602:SEND_TO_USER_INBOX",
-        "at": "2026-10-31T21:00:27+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s050",
-        "media_id": "18090981401256953,17980586762924790",
-        "at": "2026-10-31T22:15:31+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-01": {
       "story1": {
         "kind": "story",
@@ -2206,6 +2152,15 @@
         "item": "s038",
         "media_id": "17968621494247509,18148013020871423",
         "at": "2026-12-10T22:15:29+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-11": {
+      "story1": {
+        "kind": "story",
+        "item": "s039",
+        "media_id": "18345289798260498,18114723716263609",
+        "at": "2026-12-11T10:45:30+03:00",
         "mode": "auto"
       }
     }
