@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 55,
     "video": 52,
-    "story": 210,
+    "story": 211,
     "ad": 3,
     "tt_video": 53,
     "tt_carousel": 51
   },
   "last_story": {
-    "id": "s042",
+    "id": "s043",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "Hangisi bir soygazdır?",
+    "subject": "Matematik",
+    "q": "0,25 sayısının kesir karşılığı hangisidir?",
     "options": [
-      "Azot",
-      "Neon",
-      "Oksijen",
-      "Klor",
-      "Hidrojen"
+      "1/5",
+      "1/2",
+      "2/5",
+      "1/4",
+      "3/4"
     ],
-    "answer": 1,
-    "explain": "Neon 8A grubundadır."
+    "answer": 3,
+    "explain": "25/100 = 1/4"
   },
   "posted": {
-    "2026-11-01": {
-      "story1": {
-        "kind": "story",
-        "item": "s051",
-        "media_id": "18136468699656330,18011386010775862",
-        "at": "2026-11-01T10:45:29+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c001",
-        "media_id": "18416448760083809",
-        "at": "2026-11-01T12:00:32+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s052",
-        "media_id": "18154956346528717,18133794247702873",
-        "at": "2026-11-01T14:34:20+03:00",
-        "mode": "manual"
-      },
-      "afternoon": {
-        "kind": "ad",
-        "item": "netio_iddiali",
-        "media_id": "18108266678570173",
-        "at": "2026-11-01T16:00:38+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v013",
-        "media_id": "v_inbox_file~v2.7703217755870595080:SEND_TO_USER_INBOX",
-        "at": "2026-11-01T18:00:28+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s053",
-        "media_id": "18014303522988134,18117619511623469",
-        "at": "2026-11-01T19:45:29+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c011",
-        "media_id": "p_inbox_url~v2.7703263908307650580:SEND_TO_USER_INBOX",
-        "at": "2026-11-01T21:00:12+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s054",
-        "media_id": "18484484728118177,17963879091225154",
-        "at": "2026-11-01T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-02": {
       "story1": {
         "kind": "story",
@@ -2206,6 +2152,15 @@
         "item": "s042",
         "media_id": "18132258463849587,18125197567963637",
         "at": "2026-12-11T22:15:32+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-12": {
+      "story1": {
+        "kind": "story",
+        "item": "s043",
+        "media_id": "18124675198977065,17995672256862051",
+        "at": "2026-12-12T10:45:29+03:00",
         "mode": "auto"
       }
     }
