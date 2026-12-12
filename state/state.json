@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 55,
     "video": 53,
-    "story": 211,
+    "story": 212,
     "ad": 3,
     "tt_video": 53,
     "tt_carousel": 51
   },
   "last_story": {
-    "id": "s043",
+    "id": "s044",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "0,25 sayısının kesir karşılığı hangisidir?",
+    "subject": "Tarih",
+    "q": "Lozan Antlaşması hangi yıl imzalandı?",
     "options": [
-      "1/5",
-      "1/2",
-      "2/5",
-      "1/4",
-      "3/4"
+      "1920",
+      "1921",
+      "1923",
+      "1919",
+      "1922"
     ],
-    "answer": 3,
-    "explain": "25/100 = 1/4"
+    "answer": 2,
+    "explain": "24 Temmuz 1923"
   },
   "posted": {
     "2026-11-02": {
@@ -2168,6 +2168,13 @@
         "item": "v011",
         "media_id": "17920571826473263",
         "at": "2026-12-12T12:00:36+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s044",
+        "media_id": "17954947467055693,18162974830519195",
+        "at": "2026-12-12T14:45:25+03:00",
+        "mode": "auto"
       }
     }
   },
