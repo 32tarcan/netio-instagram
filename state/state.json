@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 57,
     "video": 53,
-    "story": 215,
+    "story": 216,
     "ad": 3,
     "tt_video": 54,
     "tt_carousel": 52
   },
   "last_story": {
-    "id": "s047",
+    "id": "s048",
     "exam": "TYT",
-    "subject": "Fizik",
-    "q": "Kuvvetin birimi hangisidir?",
+    "subject": "Türkçe",
+    "q": "Hangisi bir sıfat tamlamasıdır?",
     "options": [
-      "Joule",
-      "Watt",
-      "Newton",
-      "Pascal",
-      "Volt"
+      "okulun bahçesi",
+      "ev ödevi",
+      "kırmızı elma",
+      "hızlı koştu",
+      "kitabın kapağı"
     ],
     "answer": 2,
-    "explain": "Newton (N)"
+    "explain": "\"kırmızı\" sıfat, \"elma\" isim"
   },
   "posted": {
     "2026-11-03": {
@@ -2168,6 +2168,13 @@
         "item": "c001",
         "media_id": "18159287923530367",
         "at": "2026-12-13T12:00:42+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s048",
+        "media_id": "17939304522146253,18166374682504953",
+        "at": "2026-12-13T14:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
