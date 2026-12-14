@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 57,
     "video": 54,
-    "story": 218,
+    "story": 219,
     "ad": 3,
     "tt_video": 55,
     "tt_carousel": 53
   },
   "last_story": {
-    "id": "s050",
+    "id": "s051",
     "exam": "TYT",
-    "subject": "Coğrafya",
-    "q": "Ekvatora yaklaştıkça ortalama sıcaklık genel olarak nasıl değişir?",
+    "subject": "Kimya",
+    "q": "Bir su molekülünde toplam kaç atom vardır?",
     "options": [
-      "Azalır",
-      "Değişmez",
-      "Artar",
-      "Önce artar sonra azalır",
-      "Önce azalır sonra artar"
+      "2",
+      "3",
+      "4",
+      "1",
+      "5"
     ],
-    "answer": 2,
-    "explain": "Güneş ışınları daha dik açıyla gelir."
+    "answer": 1,
+    "explain": "2 hidrojen + 1 oksijen"
   },
   "posted": {
-    "2026-11-03": {
-      "story1": {
-        "kind": "story",
-        "item": "s003",
-        "media_id": "18095095214271636,18119823925961327",
-        "at": "2026-11-03T10:45:30+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c003",
-        "media_id": "18132570370695495",
-        "at": "2026-11-03T12:00:45+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s004",
-        "media_id": "18177826483449466,18046436681832101",
-        "at": "2026-11-03T15:37:59+03:00",
-        "mode": "manual"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v014",
-        "media_id": "18131539429695208",
-        "at": "2026-11-03T16:00:23+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v001",
-        "media_id": "v_inbox_file~v2.7703959688223655937:SEND_TO_USER_INBOX",
-        "at": "2026-11-03T18:00:52+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s005",
-        "media_id": "18075837422487148,18157301350460635",
-        "at": "2026-11-03T19:45:31+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c013",
-        "media_id": "p_inbox_url~v2.7704006341978998792:SEND_TO_USER_INBOX",
-        "at": "2026-11-03T21:00:11+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s006",
-        "media_id": "18114955184125382,18173741890404643",
-        "at": "2026-11-03T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-04": {
       "story1": {
         "kind": "story",
@@ -2206,6 +2152,15 @@
         "item": "s050",
         "media_id": "17970839669979915,17968632993252636",
         "at": "2026-12-13T22:15:28+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-14": {
+      "story1": {
+        "kind": "story",
+        "item": "s051",
+        "media_id": "17919038484590900,18073286528789324",
+        "at": "2026-12-14T10:45:29+03:00",
         "mode": "auto"
       }
     }
