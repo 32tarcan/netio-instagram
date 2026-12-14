@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 58,
     "video": 55,
-    "story": 221,
+    "story": 222,
     "ad": 3,
     "tt_video": 56,
     "tt_carousel": 54
   },
   "last_story": {
-    "id": "s053",
+    "id": "s054",
     "exam": "TYT",
-    "subject": "Tarih",
-    "q": "Saltanat hangi yıl kaldırıldı?",
+    "subject": "Biyoloji",
+    "q": "Kanın pıhtılaşmasında görev alan kan hücresi hangisidir?",
     "options": [
-      "1920",
-      "1922",
-      "1923",
-      "1924",
-      "1921"
+      "Alyuvar",
+      "Akyuvar",
+      "Trombosit",
+      "Plazma",
+      "Lenf"
     ],
-    "answer": 1,
-    "explain": "1 Kasım 1922"
+    "answer": 2,
+    "explain": "Trombositler (kan pulcukları)"
   },
   "posted": {
     "2026-11-04": {
@@ -2200,6 +2200,13 @@
         "item": "v014",
         "media_id": "v_inbox_file~v2.7719220770320336902:SEND_TO_USER_INBOX",
         "at": "2026-12-14T21:00:27+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s054",
+        "media_id": "18002258225840263,17928906942442738",
+        "at": "2026-12-14T22:15:22+03:00",
+        "mode": "auto"
       }
     }
   },
