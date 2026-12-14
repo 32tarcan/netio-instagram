@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 57,
     "video": 55,
-    "story": 219,
+    "story": 220,
     "ad": 3,
     "tt_video": 55,
     "tt_carousel": 53
   },
   "last_story": {
-    "id": "s051",
+    "id": "s052",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "Bir su molekülünde toplam kaç atom vardır?",
+    "subject": "Felsefe",
+    "q": "\"En yüksek iyi mutluluktur\" diyen ahlak görüşü hangisidir?",
     "options": [
-      "2",
-      "3",
-      "4",
-      "1",
-      "5"
+      "Hedonizm",
+      "Faydacılık",
+      "Egoizm",
+      "Eudaimonizm",
+      "Pozitivizm"
     ],
-    "answer": 1,
-    "explain": "2 hidrojen + 1 oksijen"
+    "answer": 3,
+    "explain": "Eudaimonizm (mutluluk ahlakı), Aristoteles"
   },
   "posted": {
     "2026-11-04": {
@@ -2168,6 +2168,13 @@
         "item": "v013",
         "media_id": "18403414783160594",
         "at": "2026-12-14T12:37:53+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s052",
+        "media_id": "18441681448199686,18380649265246600",
+        "at": "2026-12-14T14:45:29+03:00",
+        "mode": "auto"
       }
     }
   },
