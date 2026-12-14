@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 58,
     "video": 55,
-    "story": 220,
+    "story": 221,
     "ad": 3,
     "tt_video": 55,
     "tt_carousel": 54
   },
   "last_story": {
-    "id": "s052",
+    "id": "s053",
     "exam": "TYT",
-    "subject": "Felsefe",
-    "q": "\"En yüksek iyi mutluluktur\" diyen ahlak görüşü hangisidir?",
+    "subject": "Tarih",
+    "q": "Saltanat hangi yıl kaldırıldı?",
     "options": [
-      "Hedonizm",
-      "Faydacılık",
-      "Egoizm",
-      "Eudaimonizm",
-      "Pozitivizm"
+      "1920",
+      "1922",
+      "1923",
+      "1924",
+      "1921"
     ],
-    "answer": 3,
-    "explain": "Eudaimonizm (mutluluk ahlakı), Aristoteles"
+    "answer": 1,
+    "explain": "1 Kasım 1922"
   },
   "posted": {
     "2026-11-04": {
@@ -2187,6 +2187,13 @@
         "item": "c012",
         "media_id": "p_inbox_url~v2.7719174277953783828:SEND_TO_USER_INBOX",
         "at": "2026-12-14T18:00:11+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s053",
+        "media_id": "18091254119317125,18104517608415448",
+        "at": "2026-12-14T19:45:24+03:00",
+        "mode": "auto"
       }
     }
   },
