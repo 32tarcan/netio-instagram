@@ -2,74 +2,27 @@
   "pointers": {
     "carousel": 59,
     "video": 56,
-    "story": 226,
+    "story": 227,
     "ad": 3,
     "tt_video": 57,
     "tt_carousel": 55
   },
   "last_story": {
-    "id": "s002",
+    "id": "s003",
     "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Kanda oksijen taşıyan protein hangisidir?",
+    "subject": "Türkçe",
+    "q": "Hangisi bir bağlaçtır?",
     "options": [
-      "İnsülin",
-      "Hemoglobin",
-      "Keratin",
-      "Pepsin",
-      "Kolajen"
+      "güzel",
+      "koşmak",
+      "ve",
+      "hızlıca",
+      "kitap"
     ],
-    "answer": 1,
-    "explain": "Hemoglobin alyuvarlarda oksijen taşır."
+    "answer": 2,
+    "explain": "\"ve\" sözcükleri ve cümleleri bağlar."
   },
   "posted": {
-    "2026-11-05": {
-      "story1": {
-        "kind": "story",
-        "item": "s011",
-        "media_id": "17922444912446204,17904200505602849",
-        "at": "2026-11-05T10:45:24+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c005",
-        "media_id": "18014184512976948",
-        "at": "2026-11-05T12:00:35+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s012",
-        "media_id": "18212055052318180,18097563338672420",
-        "at": "2026-11-05T14:45:32+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v002",
-        "media_id": "18080071862576948",
-        "at": "2026-11-05T16:00:39+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v003",
-        "media_id": "v_inbox_file~v2.7704706204061206580:SEND_TO_USER_INBOX",
-        "at": "2026-11-05T18:17:00+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s013",
-        "media_id": "17960717394015714,18094691891207611",
-        "at": "2026-11-05T19:45:26+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c001",
-        "media_id": "p_inbox_url~v2.7704750992885205010:SEND_TO_USER_INBOX",
-        "at": "2026-11-05T21:10:05+03:00"
-      }
-    },
     "2026-11-06": {
       "story1": {
         "kind": "story",
@@ -2206,6 +2159,15 @@
         "item": "s002",
         "media_id": "18147781990521141,18381571423240457",
         "at": "2026-12-15T22:15:30+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-16": {
+      "story1": {
+        "kind": "story",
+        "item": "s003",
+        "media_id": "17876394711643982,18125490250977211",
+        "at": "2026-12-16T10:45:30+03:00",
         "mode": "auto"
       }
     }
