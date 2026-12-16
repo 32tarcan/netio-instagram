@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 59,
     "video": 57,
-    "story": 227,
+    "story": 228,
     "ad": 3,
     "tt_video": 57,
     "tt_carousel": 55
   },
   "last_story": {
-    "id": "s003",
+    "id": "s004",
     "exam": "TYT",
-    "subject": "Türkçe",
-    "q": "Hangisi bir bağlaçtır?",
+    "subject": "Tarih",
+    "q": "Cumhuriyet hangi yıl ilan edildi?",
     "options": [
-      "güzel",
-      "koşmak",
-      "ve",
-      "hızlıca",
-      "kitap"
+      "1920",
+      "1922",
+      "1924",
+      "1923",
+      "1921"
     ],
-    "answer": 2,
-    "explain": "\"ve\" sözcükleri ve cümleleri bağlar."
+    "answer": 3,
+    "explain": "29 Ekim 1923"
   },
   "posted": {
     "2026-11-06": {
@@ -2175,6 +2175,13 @@
         "item": "v001",
         "media_id": "18159855631535063",
         "at": "2026-12-16T12:00:37+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s004",
+        "media_id": "18172555222488840,17917661934670038",
+        "at": "2026-12-16T14:45:27+03:00",
+        "mode": "auto"
       }
     }
   },
