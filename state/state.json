@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 60,
     "video": 57,
-    "story": 229,
+    "story": 230,
     "ad": 3,
-    "tt_video": 57,
+    "tt_video": 58,
     "tt_carousel": 56
   },
   "last_story": {
-    "id": "s005",
+    "id": "s006",
     "exam": "TYT",
-    "subject": "Fizik",
-    "q": "Hızın SI birimi hangisidir?",
+    "subject": "Kimya",
+    "q": "En elektronegatif element hangisidir?",
     "options": [
-      "m/s²",
-      "N",
-      "km/sa",
-      "m/s",
-      "J"
+      "Oksijen",
+      "Klor",
+      "Flor",
+      "Azot",
+      "Sodyum"
     ],
-    "answer": 3,
-    "explain": "Hız: metre bölü saniye (m/s)"
+    "answer": 2,
+    "explain": "Flor (F) en elektronegatif elementtir."
   },
   "posted": {
     "2026-11-06": {
@@ -2200,6 +2200,19 @@
         "item": "s005",
         "media_id": "18144046450646646,18135731722688996",
         "at": "2026-12-16T19:45:36+03:00",
+        "mode": "auto"
+      },
+      "tt2": {
+        "kind": "tt_video",
+        "item": "v002",
+        "media_id": "v_inbox_file~v2.7719964903087327240:SEND_TO_USER_INBOX",
+        "at": "2026-12-16T21:07:14+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s006",
+        "media_id": "17959797312324193,18184516948448731",
+        "at": "2026-12-16T22:15:27+03:00",
         "mode": "auto"
       }
     }
