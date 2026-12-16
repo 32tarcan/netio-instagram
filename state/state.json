@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 60,
     "video": 57,
-    "story": 228,
+    "story": 229,
     "ad": 3,
     "tt_video": 57,
     "tt_carousel": 56
   },
   "last_story": {
-    "id": "s004",
+    "id": "s005",
     "exam": "TYT",
-    "subject": "Tarih",
-    "q": "Cumhuriyet hangi yıl ilan edildi?",
+    "subject": "Fizik",
+    "q": "Hızın SI birimi hangisidir?",
     "options": [
-      "1920",
-      "1922",
-      "1924",
-      "1923",
-      "1921"
+      "m/s²",
+      "N",
+      "km/sa",
+      "m/s",
+      "J"
     ],
     "answer": 3,
-    "explain": "29 Ekim 1923"
+    "explain": "Hız: metre bölü saniye (m/s)"
   },
   "posted": {
     "2026-11-06": {
@@ -2194,6 +2194,13 @@
         "item": "c014",
         "media_id": "p_inbox_url~v2.7719916581534566408:SEND_TO_USER_INBOX",
         "at": "2026-12-16T18:00:12+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s005",
+        "media_id": "18144046450646646,18135731722688996",
+        "at": "2026-12-16T19:45:36+03:00",
+        "mode": "auto"
       }
     }
   },
