@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 61,
     "video": 57,
-    "story": 231,
+    "story": 232,
     "ad": 3,
     "tt_video": 58,
     "tt_carousel": 56
   },
   "last_story": {
-    "id": "s007",
-    "exam": "TYT",
-    "subject": "Coğrafya",
-    "q": "Tamamı Türkiye'de olan en uzun akarsu hangisidir?",
+    "id": "s008",
+    "exam": "AYT",
+    "subject": "Edebiyat",
+    "q": "\"Safahat\" kimin eseridir?",
     "options": [
-      "Fırat",
-      "Sakarya",
-      "Kızılırmak",
-      "Dicle",
-      "Yeşilırmak"
+      "Mehmet Âkif Ersoy",
+      "Tevfik Fikret",
+      "Yahya Kemal",
+      "Namık Kemal",
+      "Ziya Paşa"
     ],
-    "answer": 2,
-    "explain": "Kızılırmak Türkiye'de doğup Türkiye'de denize dökülür."
+    "answer": 0,
+    "explain": "Safahat, Mehmet Âkif Ersoy'un şiirlerini topladığı eserdir."
   },
   "posted": {
     "2026-11-07": {
@@ -2175,6 +2175,13 @@
         "item": "c005",
         "media_id": "18070240685632900",
         "at": "2026-12-17T12:00:41+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s008",
+        "media_id": "18363158638169506,18085053617754821",
+        "at": "2026-12-17T14:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
