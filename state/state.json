@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 60,
     "video": 57,
-    "story": 230,
+    "story": 231,
     "ad": 3,
     "tt_video": 58,
     "tt_carousel": 56
   },
   "last_story": {
-    "id": "s006",
+    "id": "s007",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "En elektronegatif element hangisidir?",
+    "subject": "Coğrafya",
+    "q": "Tamamı Türkiye'de olan en uzun akarsu hangisidir?",
     "options": [
-      "Oksijen",
-      "Klor",
-      "Flor",
-      "Azot",
-      "Sodyum"
+      "Fırat",
+      "Sakarya",
+      "Kızılırmak",
+      "Dicle",
+      "Yeşilırmak"
     ],
     "answer": 2,
-    "explain": "Flor (F) en elektronegatif elementtir."
+    "explain": "Kızılırmak Türkiye'de doğup Türkiye'de denize dökülür."
   },
   "posted": {
-    "2026-11-06": {
-      "story1": {
-        "kind": "story",
-        "item": "s014",
-        "media_id": "17910667128663156,18397511593164095",
-        "at": "2026-11-06T10:45:29+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v003",
-        "media_id": "18110940833225039",
-        "at": "2026-11-06T12:00:39+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s015",
-        "media_id": "18121850825082962,18129740204491900",
-        "at": "2026-11-06T14:46:29+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c006",
-        "media_id": "17909996364331595",
-        "at": "2026-11-06T16:00:42+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c002",
-        "media_id": "p_inbox_url~v2.7705073181479979026:SEND_TO_USER_INBOX",
-        "at": "2026-11-06T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s016",
-        "media_id": "17920072779462817,18128812688491495",
-        "at": "2026-11-06T20:37:39+03:00",
-        "mode": "manual"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v004",
-        "media_id": "v_inbox_file~v2.7705116994881980423:SEND_TO_USER_INBOX",
-        "at": "2026-11-06T21:00:27+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s017",
-        "media_id": "18030764150692104,18118516799012934",
-        "at": "2026-11-06T21:57:02+03:00",
-        "mode": "manual"
-      }
-    },
     "2026-11-07": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s006",
         "media_id": "17959797312324193,18184516948448731",
         "at": "2026-12-16T22:15:27+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-17": {
+      "story1": {
+        "kind": "story",
+        "item": "s007",
+        "media_id": "18349239013279101,18022457243958416",
+        "at": "2026-12-17T10:45:34+03:00",
         "mode": "auto"
       }
     }
