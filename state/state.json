@@ -4,7 +4,7 @@
     "video": 60,
     "story": 240,
     "ad": 3,
-    "tt_video": 60,
+    "tt_video": 61,
     "tt_carousel": 58
   },
   "last_story": {
@@ -2188,6 +2188,12 @@
         "item": "v004",
         "media_id": "18418193086088021",
         "at": "2026-12-19T16:01:39+03:00"
+      },
+      "tt1": {
+        "kind": "tt_video",
+        "item": "v005",
+        "media_id": "v_inbox_file~v2.7721029825439320070:SEND_TO_USER_INBOX",
+        "at": "2026-12-19T18:00:23+03:00"
       }
     }
   },
