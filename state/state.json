@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 63,
     "video": 59,
-    "story": 239,
+    "story": 240,
     "ad": 3,
     "tt_video": 60,
     "tt_carousel": 58
   },
   "last_story": {
-    "id": "s015",
+    "id": "s016",
     "exam": "TYT",
-    "subject": "Tarih",
-    "q": "Malazgirt Savaşı hangi yıl yapıldı?",
+    "subject": "Türkçe",
+    "q": "Hangisinde yazım yanlışı vardır?",
     "options": [
-      "1071",
-      "1176",
-      "1243",
-      "1453",
-      "1040"
+      "Herkes geldi.",
+      "Birşey söyle.",
+      "Hiçbir şey olmadı.",
+      "Her şey yolunda.",
+      "Hiç kimse aramadı."
     ],
-    "answer": 0,
-    "explain": "1071, Anadolu'nun kapıları Türklere açıldı."
+    "answer": 1,
+    "explain": "Doğrusu ayrı yazılır: \"bir şey\""
   },
   "posted": {
     "2026-11-09": {
@@ -2175,6 +2175,13 @@
         "item": "c007",
         "media_id": "18038101856676714",
         "at": "2026-12-19T12:00:43+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s016",
+        "media_id": "17949602748440000,18084681656780936",
+        "at": "2026-12-19T14:45:29+03:00",
+        "mode": "auto"
       }
     }
   },
