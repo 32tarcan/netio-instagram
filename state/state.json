@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 62,
     "video": 59,
-    "story": 238,
+    "story": 239,
     "ad": 3,
     "tt_video": 60,
     "tt_carousel": 58
   },
   "last_story": {
-    "id": "s014",
+    "id": "s015",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "NaCl'nin günlük hayattaki adı nedir?",
+    "subject": "Tarih",
+    "q": "Malazgirt Savaşı hangi yıl yapıldı?",
     "options": [
-      "Kireç",
-      "Sofra tuzu",
-      "Çamaşır sodası",
-      "Karbonat",
-      "Çamaşır suyu"
+      "1071",
+      "1176",
+      "1243",
+      "1453",
+      "1040"
     ],
-    "answer": 1,
-    "explain": "NaCl: sodyum klorür, yani sofra tuzu."
+    "answer": 0,
+    "explain": "1071, Anadolu'nun kapıları Türklere açıldı."
   },
   "posted": {
-    "2026-11-08": {
-      "story1": {
-        "kind": "story",
-        "item": "s022",
-        "media_id": "18399436231203365,18000697647032535",
-        "at": "2026-11-08T10:45:31+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v005",
-        "media_id": "18140332384654132",
-        "at": "2026-11-08T12:00:37+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s023",
-        "media_id": "18081101618394245,17995366020112541",
-        "at": "2026-11-08T14:45:32+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c008",
-        "media_id": "17994761625117152",
-        "at": "2026-11-08T16:00:44+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c004",
-        "media_id": "p_inbox_url~v2.7705815461943756820:SEND_TO_USER_INBOX",
-        "at": "2026-11-08T18:00:11+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s024",
-        "media_id": "18099333071447453,18228028843337847",
-        "at": "2026-11-08T19:45:27+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v006",
-        "media_id": "v_inbox_file~v2.7705861724691269640:SEND_TO_USER_INBOX",
-        "at": "2026-11-08T21:00:25+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s025",
-        "media_id": "17915127741552028,18080411207406361",
-        "at": "2026-11-08T22:15:31+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-09": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s014",
         "media_id": "18145843807722473,18137971822688240",
         "at": "2026-12-18T22:15:27+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-19": {
+      "story1": {
+        "kind": "story",
+        "item": "s015",
+        "media_id": "17885841975632915,18094282757270672",
+        "at": "2026-12-19T10:45:35+03:00",
         "mode": "auto"
       }
     }
