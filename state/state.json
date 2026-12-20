@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 63,
     "video": 61,
-    "story": 243,
+    "story": 244,
     "ad": 3,
     "tt_video": 61,
     "tt_carousel": 59
   },
   "last_story": {
-    "id": "s019",
-    "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Hangi baz DNA'da bulunmaz?",
+    "id": "s020",
+    "exam": "AYT",
+    "subject": "Edebiyat",
+    "q": "İlk yerli tiyatro eseri hangisidir?",
     "options": [
-      "Adenin",
-      "Guanin",
-      "Urasil",
-      "Timin",
-      "Sitozin"
+      "Vatan yahut Silistre",
+      "Şair Evlenmek",
+      "Zavallı Çocuk",
+      "Akif Bey",
+      "Zoraki Tabip"
     ],
-    "answer": 2,
-    "explain": "Urasil RNA'da bulunur, DNA'da bulunmaz."
+    "answer": 1,
+    "explain": "Şinasi'nin Şair Evlenmek'i (1860)."
   },
   "posted": {
     "2026-11-10": {
@@ -2182,6 +2182,13 @@
         "item": "v005",
         "media_id": "18124523600600891",
         "at": "2026-12-20T12:00:37+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s020",
+        "media_id": "18085952480441697,18094188818269063",
+        "at": "2026-12-20T14:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
