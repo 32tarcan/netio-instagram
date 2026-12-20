@@ -2,74 +2,27 @@
   "pointers": {
     "carousel": 63,
     "video": 60,
-    "story": 242,
+    "story": 243,
     "ad": 3,
     "tt_video": 61,
     "tt_carousel": 59
   },
   "last_story": {
-    "id": "s018",
+    "id": "s019",
     "exam": "TYT",
-    "subject": "Coğrafya",
-    "q": "Türkiye'nin en büyük gölü hangisidir?",
+    "subject": "Biyoloji",
+    "q": "Hangi baz DNA'da bulunmaz?",
     "options": [
-      "Tuz Gölü",
-      "Van Gölü",
-      "Beyşehir Gölü",
-      "Eğirdir Gölü",
-      "İznik Gölü"
+      "Adenin",
+      "Guanin",
+      "Urasil",
+      "Timin",
+      "Sitozin"
     ],
-    "answer": 1,
-    "explain": "Van Gölü Türkiye'nin en büyük gölüdür."
+    "answer": 2,
+    "explain": "Urasil RNA'da bulunur, DNA'da bulunmaz."
   },
   "posted": {
-    "2026-11-09": {
-      "story1": {
-        "kind": "story",
-        "item": "s026",
-        "media_id": "18217025875361587,17916914646541727",
-        "at": "2026-11-09T10:45:31+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c009",
-        "media_id": "18116507681030590",
-        "at": "2026-11-09T12:00:40+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s027",
-        "media_id": "18099920024675586,17993984307077594",
-        "at": "2026-11-09T14:45:27+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v006",
-        "media_id": "18100342823411509",
-        "at": "2026-11-09T16:00:53+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v007",
-        "media_id": "v_inbox_file~v2.7706186454657091591:SEND_TO_USER_INBOX",
-        "at": "2026-11-09T18:00:18+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s028",
-        "media_id": "18341825740273013,18001003227010111",
-        "at": "2026-11-09T19:45:30+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c005",
-        "media_id": "p_inbox_url~v2.7706231523041724437:SEND_TO_USER_INBOX",
-        "at": "2026-11-09T21:00:12+03:00"
-      }
-    },
     "2026-11-10": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2166,15 @@
         "item": "s018",
         "media_id": "18134663149891235,18140402521736927",
         "at": "2026-12-19T22:15:31+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-20": {
+      "story1": {
+        "kind": "story",
+        "item": "s019",
+        "media_id": "18205571986381272,17898802734437510",
+        "at": "2026-12-20T10:45:32+03:00",
         "mode": "auto"
       }
     }
