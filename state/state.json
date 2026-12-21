@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 65,
     "video": 61,
-    "story": 247,
+    "story": 248,
     "ad": 3,
     "tt_video": 62,
     "tt_carousel": 60
   },
   "last_story": {
-    "id": "s023",
+    "id": "s024",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "25 °C'de pH değeri 7'den büyük olan çözelti nasıldır?",
+    "subject": "Felsefe",
+    "q": "\"Bildiğim tek şey, hiçbir şey bilmediğimdir.\" sözü kime atfedilir?",
     "options": [
-      "Asidik",
-      "Nötr",
-      "Bazik",
-      "Tuzlu",
-      "Kuvvetli asidik"
+      "Sokrates",
+      "Aristoteles",
+      "Thales",
+      "Herakleitos",
+      "Pisagor"
     ],
-    "answer": 2,
-    "explain": "pH > 7 → bazik"
+    "answer": 0,
+    "explain": "Sokrates'e atfedilir."
   },
   "posted": {
     "2026-11-11": {
@@ -2182,6 +2182,13 @@
         "item": "c009",
         "media_id": "18424113217089369",
         "at": "2026-12-21T12:00:40+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s024",
+        "media_id": "17971739676219592,18037904069691302",
+        "at": "2026-12-21T14:45:33+03:00",
+        "mode": "auto"
       }
     }
   },
