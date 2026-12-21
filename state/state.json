@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 64,
     "video": 61,
-    "story": 246,
+    "story": 247,
     "ad": 3,
     "tt_video": 62,
     "tt_carousel": 60
   },
   "last_story": {
-    "id": "s022",
+    "id": "s023",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "x + 3 = 2x − 5 ise x kaçtır?",
+    "subject": "Kimya",
+    "q": "25 °C'de pH değeri 7'den büyük olan çözelti nasıldır?",
     "options": [
-      "8",
-      "2",
-      "−2",
-      "5",
-      "−8"
+      "Asidik",
+      "Nötr",
+      "Bazik",
+      "Tuzlu",
+      "Kuvvetli asidik"
     ],
-    "answer": 0,
-    "explain": "3 + 5 = 2x − x → x = 8"
+    "answer": 2,
+    "explain": "pH > 7 → bazik"
   },
   "posted": {
-    "2026-11-10": {
-      "story1": {
-        "kind": "story",
-        "item": "s029",
-        "media_id": "17914191864475151,18113278481608811",
-        "at": "2026-11-10T10:45:30+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v007",
-        "media_id": "18009761798787110",
-        "at": "2026-11-10T12:00:38+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s030",
-        "media_id": "18110006558193497,18099936107658654",
-        "at": "2026-11-10T14:45:25+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c010",
-        "media_id": "17966895657238934",
-        "at": "2026-11-10T16:00:49+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c006",
-        "media_id": "p_inbox_url~v2.7706557512308410386:SEND_TO_USER_INBOX",
-        "at": "2026-11-10T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s031",
-        "media_id": "18135553993740246,18112834853234072",
-        "at": "2026-11-10T19:45:32+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v008",
-        "media_id": "v_inbox_file~v2.7706603562436921345:SEND_TO_USER_INBOX",
-        "at": "2026-11-10T21:00:27+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s032",
-        "media_id": "18140791984658340,18074641556782839",
-        "at": "2026-11-10T22:15:25+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-11": {
       "story1": {
         "kind": "story",
@@ -2220,6 +2166,15 @@
         "item": "s022",
         "media_id": "18089130416710480,18163438831512177",
         "at": "2026-12-20T22:15:35+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-21": {
+      "story1": {
+        "kind": "story",
+        "item": "s023",
+        "media_id": "18109750994648680,18122926628012128",
+        "at": "2026-12-21T10:45:30+03:00",
         "mode": "auto"
       }
     }
