@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 65,
     "video": 62,
-    "story": 248,
+    "story": 249,
     "ad": 3,
     "tt_video": 63,
     "tt_carousel": 60
   },
   "last_story": {
-    "id": "s024",
+    "id": "s025",
     "exam": "TYT",
-    "subject": "Felsefe",
-    "q": "\"Bildiğim tek şey, hiçbir şey bilmediğimdir.\" sözü kime atfedilir?",
+    "subject": "Tarih",
+    "q": "TBMM hangi tarihte açıldı?",
     "options": [
-      "Sokrates",
-      "Aristoteles",
-      "Thales",
-      "Herakleitos",
-      "Pisagor"
+      "29 Ekim 1923",
+      "19 Mayıs 1919",
+      "23 Nisan 1920",
+      "30 Ağustos 1922",
+      "24 Temmuz 1923"
     ],
-    "answer": 0,
-    "explain": "Sokrates'e atfedilir."
+    "answer": 2,
+    "explain": "23 Nisan 1920"
   },
   "posted": {
     "2026-11-11": {
@@ -2201,6 +2201,13 @@
         "item": "v007",
         "media_id": "v_inbox_file~v2.7721771992206247956:SEND_TO_USER_INBOX",
         "at": "2026-12-21T18:00:29+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s025",
+        "media_id": "18145094521756317,18132648256907395",
+        "at": "2026-12-21T19:45:28+03:00",
+        "mode": "auto"
       }
     }
   },
