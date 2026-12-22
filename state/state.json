@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 66,
     "video": 63,
-    "story": 252,
+    "story": 253,
     "ad": 3,
     "tt_video": 63,
     "tt_carousel": 62
   },
   "last_story": {
-    "id": "s028",
+    "id": "s029",
     "exam": "TYT",
-    "subject": "Türkçe",
-    "q": "\"Kitaplık\" sözcüğündeki \"-lık\" ne tür bir ektir?",
+    "subject": "Matematik",
+    "q": "|−7| + |3| kaçtır?",
     "options": [
-      "Çekim eki",
-      "Yapım eki",
-      "Hâl eki",
-      "İyelik eki",
-      "Bağlaç"
+      "−4",
+      "4",
+      "10",
+      "−10",
+      "21"
     ],
-    "answer": 1,
-    "explain": "Yeni bir sözcük türettiği için yapım ekidir."
+    "answer": 2,
+    "explain": "7 + 3 = 10"
   },
   "posted": {
     "2026-11-12": {
@@ -2201,6 +2201,13 @@
         "item": "c006",
         "media_id": "p_inbox_url~v2.7722143141993728021:SEND_TO_USER_INBOX",
         "at": "2026-12-22T18:00:11+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s029",
+        "media_id": "18127354891969940,17913238479331843",
+        "at": "2026-12-22T19:45:32+03:00",
+        "mode": "auto"
       }
     }
   },
