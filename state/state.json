@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 65,
     "video": 63,
-    "story": 251,
+    "story": 252,
     "ad": 3,
     "tt_video": 63,
     "tt_carousel": 61
   },
   "last_story": {
-    "id": "s027",
+    "id": "s028",
     "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Fotosentez hangi organelde gerçekleşir?",
+    "subject": "Türkçe",
+    "q": "\"Kitaplık\" sözcüğündeki \"-lık\" ne tür bir ektir?",
     "options": [
-      "Mitokondri",
-      "Kloroplast",
-      "Ribozom",
-      "Sentrozom",
-      "Golgi"
+      "Çekim eki",
+      "Yapım eki",
+      "Hâl eki",
+      "İyelik eki",
+      "Bağlaç"
     ],
     "answer": 1,
-    "explain": "Kloroplast"
+    "explain": "Yeni bir sözcük türettiği için yapım ekidir."
   },
   "posted": {
     "2026-11-12": {
@@ -2182,6 +2182,13 @@
         "item": "v007",
         "media_id": "18160381522477098",
         "at": "2026-12-22T12:00:37+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s028",
+        "media_id": "17923279638542975,18187981051428308",
+        "at": "2026-12-22T14:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
