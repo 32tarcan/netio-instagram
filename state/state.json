@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 65,
     "video": 62,
-    "story": 250,
+    "story": 251,
     "ad": 3,
     "tt_video": 63,
     "tt_carousel": 61
   },
   "last_story": {
-    "id": "s026",
+    "id": "s027",
     "exam": "TYT",
-    "subject": "Geometri",
-    "q": "Bir üçgenin dış açıları toplamı kaç derecedir?",
+    "subject": "Biyoloji",
+    "q": "Fotosentez hangi organelde gerçekleşir?",
     "options": [
-      "360°",
-      "180°",
-      "270°",
-      "540°",
-      "720°"
+      "Mitokondri",
+      "Kloroplast",
+      "Ribozom",
+      "Sentrozom",
+      "Golgi"
     ],
-    "answer": 0,
-    "explain": "Her çokgende dış açılar toplamı 360°'dir."
+    "answer": 1,
+    "explain": "Kloroplast"
   },
   "posted": {
-    "2026-11-11": {
-      "story1": {
-        "kind": "story",
-        "item": "s033",
-        "media_id": "18472480810143096,17917725318543050",
-        "at": "2026-11-11T10:45:30+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c011",
-        "media_id": "18109834484461476",
-        "at": "2026-11-11T12:00:44+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s034",
-        "media_id": "18105772487022367,17911419585580404",
-        "at": "2026-11-11T15:37:56+03:00",
-        "mode": "manual"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v008",
-        "media_id": "18117596240590465",
-        "at": "2026-11-11T16:00:38+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v009",
-        "media_id": "v_inbox_file~v2.7706958486265055252:SEND_TO_USER_INBOX",
-        "at": "2026-11-11T19:56:58+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s035",
-        "media_id": "18136533157722905,18135916243665085",
-        "at": "2026-11-11T19:57:29+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c007",
-        "media_id": "p_inbox_url~v2.7706974992847816711:SEND_TO_USER_INBOX",
-        "at": "2026-11-11T21:00:12+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s036",
-        "media_id": "18482177467112762,18360550789223369",
-        "at": "2026-11-11T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-12": {
       "story1": {
         "kind": "story",
@@ -2220,6 +2166,15 @@
         "item": "s026",
         "media_id": "18100542089267559,17942915694125024",
         "at": "2026-12-21T22:15:34+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-22": {
+      "story1": {
+        "kind": "story",
+        "item": "s027",
+        "media_id": "18115383455264994,18153586340257382",
+        "at": "2026-12-22T10:45:31+03:00",
         "mode": "auto"
       }
     }
