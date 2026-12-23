@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 66,
     "video": 63,
-    "story": 254,
+    "story": 255,
     "ad": 3,
     "tt_video": 64,
     "tt_carousel": 62
   },
   "last_story": {
-    "id": "s030",
+    "id": "s031",
     "exam": "TYT",
-    "subject": "Coğrafya",
-    "q": "Maki bitki örtüsü hangi iklime aittir?",
+    "subject": "Fizik",
+    "q": "Işığın boşluktaki hızı yaklaşık kaçtır?",
     "options": [
-      "Karadeniz",
-      "Akdeniz",
-      "Karasal",
-      "Çöl",
-      "Muson"
+      "300.000 km/s",
+      "3.000 km/s",
+      "340 m/s",
+      "30.000 km/s",
+      "150.000 km/s"
     ],
-    "answer": 1,
-    "explain": "Maki, Akdeniz ikliminin bitki örtüsüdür."
+    "answer": 0,
+    "explain": "Yaklaşık 300.000 km/s"
   },
   "posted": {
-    "2026-11-12": {
-      "story1": {
-        "kind": "story",
-        "item": "s037",
-        "media_id": "18011812037777302,18638790256040593",
-        "at": "2026-11-12T10:45:25+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v009",
-        "media_id": "18075357530491018",
-        "at": "2026-11-12T12:01:25+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s038",
-        "media_id": "18228998506327976,18135830851742683",
-        "at": "2026-11-12T14:45:28+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c012",
-        "media_id": "18133408936863772",
-        "at": "2026-11-12T16:00:43+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c008",
-        "media_id": "p_inbox_url~v2.7707299683303229458:SEND_TO_USER_INBOX",
-        "at": "2026-11-12T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s039",
-        "media_id": "17955766089301665,18130643557853771",
-        "at": "2026-11-12T19:45:28+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v010",
-        "media_id": "v_inbox_file~v2.7707346123228497940:SEND_TO_USER_INBOX",
-        "at": "2026-11-12T21:00:27+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s040",
-        "media_id": "18454863826123757,18130347481870548",
-        "at": "2026-11-12T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-13": {
       "story1": {
         "kind": "story",
@@ -2220,6 +2166,15 @@
         "item": "s030",
         "media_id": "18115129955251073,18124151248777812",
         "at": "2026-12-22T22:15:30+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-23": {
+      "story1": {
+        "kind": "story",
+        "item": "s031",
+        "media_id": "18105021023389128,18032975300929118",
+        "at": "2026-12-23T10:45:32+03:00",
         "mode": "auto"
       }
     }
