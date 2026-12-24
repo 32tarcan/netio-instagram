@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 67,
     "video": 65,
-    "story": 258,
+    "story": 259,
     "ad": 3,
     "tt_video": 65,
     "tt_carousel": 63
   },
   "last_story": {
-    "id": "s034",
+    "id": "s035",
     "exam": "TYT",
-    "subject": "Tarih",
-    "q": "İstanbul hangi yıl fethedildi?",
+    "subject": "Matematik",
+    "q": "Bir sayının 3 katının 4 fazlası 19'dur. Sayı kaçtır?",
     "options": [
-      "1071",
-      "1299",
-      "1453",
-      "1517",
-      "1402"
+      "5",
+      "6",
+      "4",
+      "7",
+      "3"
     ],
-    "answer": 2,
-    "explain": "1453, Fatih Sultan Mehmet"
+    "answer": 0,
+    "explain": "3x + 4 = 19 → x = 5"
   },
   "posted": {
     "2026-11-14": {
@@ -2175,6 +2175,13 @@
         "item": "v009",
         "media_id": "17885467875546643",
         "at": "2026-12-24T12:00:52+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s035",
+        "media_id": "18508327321109449,18003996105029313",
+        "at": "2026-12-24T14:45:28+03:00",
+        "mode": "auto"
       }
     }
   },
