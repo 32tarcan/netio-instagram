@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 67,
     "video": 64,
-    "story": 257,
+    "story": 258,
     "ad": 3,
     "tt_video": 65,
     "tt_carousel": 63
   },
   "last_story": {
-    "id": "s033",
+    "id": "s034",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "Atom numarası neyi gösterir?",
+    "subject": "Tarih",
+    "q": "İstanbul hangi yıl fethedildi?",
     "options": [
-      "Kütle numarasını",
-      "Nötron sayısını",
-      "Katman sayısını",
-      "Proton sayısını",
-      "Elektron ilgisini"
+      "1071",
+      "1299",
+      "1453",
+      "1517",
+      "1402"
     ],
-    "answer": 3,
-    "explain": "Atom numarası = proton sayısı"
+    "answer": 2,
+    "explain": "1453, Fatih Sultan Mehmet"
   },
   "posted": {
-    "2026-11-13": {
-      "story1": {
-        "kind": "story",
-        "item": "s041",
-        "media_id": "18130122239493234,18656292154049302",
-        "at": "2026-11-13T10:45:28+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c013",
-        "media_id": "18131627182859112",
-        "at": "2026-11-13T12:00:49+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s042",
-        "media_id": "18379325206212869,18111200546191185",
-        "at": "2026-11-13T14:45:32+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v010",
-        "media_id": "17926813575432335",
-        "at": "2026-11-13T16:01:23+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v011",
-        "media_id": "v_inbox_file~v2.7707670767760295944:SEND_TO_USER_INBOX",
-        "at": "2026-11-13T18:00:15+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s043",
-        "media_id": "18117868861836609,18132376087887250",
-        "at": "2026-11-13T19:45:31+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c009",
-        "media_id": "p_inbox_url~v2.7707717243534084117:SEND_TO_USER_INBOX",
-        "at": "2026-11-13T21:00:12+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s044",
-        "media_id": "18100908314397813,17964643683257346",
-        "at": "2026-11-13T22:15:28+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-14": {
       "story1": {
         "kind": "story",
@@ -2214,6 +2160,15 @@
         "item": "c007",
         "media_id": "p_inbox_url~v2.7722560570663192583:SEND_TO_USER_INBOX",
         "at": "2026-12-23T21:00:13+03:00"
+      }
+    },
+    "2026-12-24": {
+      "story1": {
+        "kind": "story",
+        "item": "s034",
+        "media_id": "18458671687132990,18087602387348330",
+        "at": "2026-12-24T10:45:29+03:00",
+        "mode": "auto"
       }
     }
   },
