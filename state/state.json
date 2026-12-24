@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 68,
     "video": 65,
-    "story": 259,
+    "story": 260,
     "ad": 3,
     "tt_video": 65,
     "tt_carousel": 64
   },
   "last_story": {
-    "id": "s035",
+    "id": "s036",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "Bir sayının 3 katının 4 fazlası 19'dur. Sayı kaçtır?",
+    "subject": "Biyoloji",
+    "q": "İnsanın vücut hücrelerinde kaç kromozom bulunur?",
     "options": [
-      "5",
-      "6",
-      "4",
-      "7",
-      "3"
+      "23",
+      "44",
+      "46",
+      "48",
+      "92"
     ],
-    "answer": 0,
-    "explain": "3x + 4 = 19 → x = 5"
+    "answer": 2,
+    "explain": "2n = 46"
   },
   "posted": {
     "2026-11-14": {
@@ -2194,6 +2194,13 @@
         "item": "c008",
         "media_id": "p_inbox_url~v2.7722885085768026113:SEND_TO_USER_INBOX",
         "at": "2026-12-24T18:00:12+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s036",
+        "media_id": "18043105634896801,17916620454595109",
+        "at": "2026-12-24T19:46:52+03:00",
+        "mode": "auto"
       }
     }
   },
