@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 68,
     "video": 65,
-    "story": 261,
+    "story": 262,
     "ad": 3,
     "tt_video": 66,
     "tt_carousel": 64
   },
   "last_story": {
-    "id": "s037",
+    "id": "s038",
     "exam": "TYT",
-    "subject": "Türkçe",
-    "q": "Hangisi bir zamirdir?",
+    "subject": "Felsefe",
+    "q": "Kritisizm (eleştirel felsefe) akımının kurucusu kimdir?",
     "options": [
-      "güzel",
-      "koşu",
-      "biz",
-      "hızla",
-      "ve"
+      "Hume",
+      "Kant",
+      "Locke",
+      "Comte",
+      "Descartes"
     ],
-    "answer": 2,
-    "explain": "\"biz\" kişi zamiridir."
+    "answer": 1,
+    "explain": "Immanuel Kant"
   },
   "posted": {
-    "2026-11-14": {
-      "story1": {
-        "kind": "story",
-        "item": "s045",
-        "media_id": "17943503040395495,18028312016925972",
-        "at": "2026-11-14T10:45:29+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v011",
-        "media_id": "18106068260632519",
-        "at": "2026-11-14T12:38:43+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s046",
-        "media_id": "18432624256150150,18128869966906984",
-        "at": "2026-11-14T14:45:30+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c014",
-        "media_id": "18157096876534709",
-        "at": "2026-11-14T16:00:38+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c010",
-        "media_id": "p_inbox_url~v2.7708041953895516212:SEND_TO_USER_INBOX",
-        "at": "2026-11-14T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s047",
-        "media_id": "18113360348524555,18077270258733563",
-        "at": "2026-11-14T19:45:29+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v012",
-        "media_id": "v_inbox_file~v2.7708088224048072710:SEND_TO_USER_INBOX",
-        "at": "2026-11-14T21:00:27+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s048",
-        "media_id": "18130448131917706,17906740050601765",
-        "at": "2026-11-14T22:15:34+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-15": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s037",
         "media_id": "18129229741809934,18082108910455156",
         "at": "2026-12-24T22:15:30+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-25": {
+      "story1": {
+        "kind": "story",
+        "item": "s038",
+        "media_id": "18002122836111307,17878080228645148",
+        "at": "2026-12-25T10:45:31+03:00",
         "mode": "auto"
       }
     }
