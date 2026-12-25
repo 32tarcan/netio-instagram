@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 69,
     "video": 65,
-    "story": 262,
+    "story": 263,
     "ad": 3,
     "tt_video": 66,
     "tt_carousel": 64
   },
   "last_story": {
-    "id": "s038",
+    "id": "s039",
     "exam": "TYT",
-    "subject": "Felsefe",
-    "q": "Kritisizm (eleştirel felsefe) akımının kurucusu kimdir?",
+    "subject": "Geometri",
+    "q": "Eşkenar üçgenin bir iç açısı kaç derecedir?",
     "options": [
-      "Hume",
-      "Kant",
-      "Locke",
-      "Comte",
-      "Descartes"
+      "45°",
+      "90°",
+      "120°",
+      "60°",
+      "30°"
     ],
-    "answer": 1,
-    "explain": "Immanuel Kant"
+    "answer": 3,
+    "explain": "180 ÷ 3 = 60°"
   },
   "posted": {
     "2026-11-15": {
@@ -2175,6 +2175,13 @@
         "item": "c013",
         "media_id": "17892510552689494",
         "at": "2026-12-25T12:00:43+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s039",
+        "media_id": "17972002062213586,18113285420361714",
+        "at": "2026-12-25T14:45:31+03:00",
+        "mode": "auto"
       }
     }
   },
