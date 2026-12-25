@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 69,
     "video": 66,
-    "story": 264,
+    "story": 265,
     "ad": 3,
     "tt_video": 67,
     "tt_carousel": 65
   },
   "last_story": {
-    "id": "s040",
+    "id": "s041",
     "exam": "TYT",
-    "subject": "Fizik",
-    "q": "Ses havada yaklaşık kaç m/s hızla yayılır?",
+    "subject": "Coğrafya",
+    "q": "Türkiye'de en çok yağış alan bölge hangisidir?",
     "options": [
-      "34",
-      "340",
-      "3400",
-      "34.000",
-      "1500"
+      "İç Anadolu",
+      "Güneydoğu Anadolu",
+      "Karadeniz",
+      "Ege",
+      "Akdeniz"
     ],
-    "answer": 1,
-    "explain": "Yaklaşık 340 m/s"
+    "answer": 2,
+    "explain": "Karadeniz Bölgesi"
   },
   "posted": {
     "2026-11-15": {
@@ -2207,6 +2207,13 @@
         "item": "c009",
         "media_id": "p_inbox_url~v2.7723302727815710727:SEND_TO_USER_INBOX",
         "at": "2026-12-25T21:00:11+03:00"
+      },
+      "story4": {
+        "kind": "story",
+        "item": "s041",
+        "media_id": "17974617686964424,17919642096475210",
+        "at": "2026-12-25T22:15:31+03:00",
+        "mode": "auto"
       }
     }
   },
