@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 69,
     "video": 66,
-    "story": 265,
+    "story": 266,
     "ad": 3,
     "tt_video": 67,
     "tt_carousel": 65
   },
   "last_story": {
-    "id": "s041",
+    "id": "s042",
     "exam": "TYT",
-    "subject": "Coğrafya",
-    "q": "Türkiye'de en çok yağış alan bölge hangisidir?",
+    "subject": "Kimya",
+    "q": "Hangisi bir soygazdır?",
     "options": [
-      "İç Anadolu",
-      "Güneydoğu Anadolu",
-      "Karadeniz",
-      "Ege",
-      "Akdeniz"
+      "Azot",
+      "Neon",
+      "Oksijen",
+      "Klor",
+      "Hidrojen"
     ],
-    "answer": 2,
-    "explain": "Karadeniz Bölgesi"
+    "answer": 1,
+    "explain": "Neon 8A grubundadır."
   },
   "posted": {
-    "2026-11-15": {
-      "story1": {
-        "kind": "story",
-        "item": "s049",
-        "media_id": "17923090824459532,18163085845454625",
-        "at": "2026-11-15T10:45:30+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c001",
-        "media_id": "18122798584954713",
-        "at": "2026-11-15T12:00:43+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s050",
-        "media_id": "18063047669585376,17963850798248643",
-        "at": "2026-11-15T14:45:28+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v012",
-        "media_id": "18154428238526512",
-        "at": "2026-11-15T16:37:47+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v013",
-        "media_id": "v_inbox_file~v2.7708412957500065800:SEND_TO_USER_INBOX",
-        "at": "2026-11-15T18:00:27+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s051",
-        "media_id": "18129208927850548,18109259693267144",
-        "at": "2026-11-15T19:45:27+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c011",
-        "media_id": "p_inbox_url~v2.7708459381838350357:SEND_TO_USER_INBOX",
-        "at": "2026-11-15T21:00:11+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s052",
-        "media_id": "18139472155717060,18102260477650071",
-        "at": "2026-11-15T22:15:29+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-16": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s041",
         "media_id": "17974617686964424,17919642096475210",
         "at": "2026-12-25T22:15:31+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-26": {
+      "story1": {
+        "kind": "story",
+        "item": "s042",
+        "media_id": "17918081589669216,17938909194422016",
+        "at": "2026-12-26T10:45:28+03:00",
         "mode": "auto"
       }
     }
