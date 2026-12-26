@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 69,
     "video": 67,
-    "story": 266,
+    "story": 267,
     "ad": 3,
     "tt_video": 67,
     "tt_carousel": 65
   },
   "last_story": {
-    "id": "s042",
+    "id": "s043",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "Hangisi bir soygazdır?",
+    "subject": "Matematik",
+    "q": "0,25 sayısının kesir karşılığı hangisidir?",
     "options": [
-      "Azot",
-      "Neon",
-      "Oksijen",
-      "Klor",
-      "Hidrojen"
+      "1/5",
+      "1/2",
+      "2/5",
+      "1/4",
+      "3/4"
     ],
-    "answer": 1,
-    "explain": "Neon 8A grubundadır."
+    "answer": 3,
+    "explain": "25/100 = 1/4"
   },
   "posted": {
     "2026-11-16": {
@@ -2175,6 +2175,13 @@
         "item": "v011",
         "media_id": "18661086448026872",
         "at": "2026-12-26T12:00:38+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s043",
+        "media_id": "18133470932304002,18128864327297714",
+        "at": "2026-12-26T14:45:32+03:00",
+        "mode": "auto"
       }
     }
   },
