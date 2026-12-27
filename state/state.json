@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 70,
     "video": 67,
-    "story": 269,
+    "story": 270,
     "ad": 3,
     "tt_video": 68,
     "tt_carousel": 66
   },
   "last_story": {
-    "id": "s045",
-    "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "İnsan kalbinde kaç odacık vardır?",
+    "id": "s046",
+    "exam": "AYT",
+    "subject": "Edebiyat",
+    "q": "\"Sinekli Bakkal\" romanının yazarı kimdir?",
     "options": [
-      "4",
-      "2",
-      "3",
-      "5",
-      "6"
+      "Refik Halit Karay",
+      "Halide Edib Adıvar",
+      "Reşat Nuri Güntekin",
+      "Ahmet Hamdi Tanpınar",
+      "Peyami Safa"
     ],
-    "answer": 0,
-    "explain": "2 kulakçık + 2 karıncık"
+    "answer": 1,
+    "explain": "Halide Edib Adıvar"
   },
   "posted": {
-    "2026-11-16": {
-      "story1": {
-        "kind": "story",
-        "item": "s053",
-        "media_id": "18002817567032566,17961767349013624",
-        "at": "2026-11-16T10:45:29+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v013",
-        "media_id": "17989720706885701",
-        "at": "2026-11-16T12:01:22+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s054",
-        "media_id": "18131104669858195,18203062717391824",
-        "at": "2026-11-16T14:45:25+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c002",
-        "media_id": "17954134791309635",
-        "at": "2026-11-16T16:00:42+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c012",
-        "media_id": "p_inbox_url~v2.7708784033266632722:SEND_TO_USER_INBOX",
-        "at": "2026-11-16T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s055",
-        "media_id": "18313958128305009,17985746730121121",
-        "at": "2026-11-16T19:45:32+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v014",
-        "media_id": "v_inbox_file~v2.7708830424361322514:SEND_TO_USER_INBOX",
-        "at": "2026-11-16T21:00:27+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s056",
-        "media_id": "18647114749012592,18485628937119986",
-        "at": "2026-11-16T22:15:25+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-17": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s045",
         "media_id": "18124479913991489,18132382543678013",
         "at": "2026-12-26T22:15:29+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-27": {
+      "story1": {
+        "kind": "story",
+        "item": "s046",
+        "media_id": "17961289680340426,18075915074513051",
+        "at": "2026-12-27T10:45:32+03:00",
         "mode": "auto"
       }
     }
