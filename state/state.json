@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 71,
     "video": 67,
-    "story": 270,
+    "story": 271,
     "ad": 3,
     "tt_video": 68,
     "tt_carousel": 66
   },
   "last_story": {
-    "id": "s046",
-    "exam": "AYT",
-    "subject": "Edebiyat",
-    "q": "\"Sinekli Bakkal\" romanının yazarı kimdir?",
+    "id": "s047",
+    "exam": "TYT",
+    "subject": "Fizik",
+    "q": "Kuvvetin birimi hangisidir?",
     "options": [
-      "Refik Halit Karay",
-      "Halide Edib Adıvar",
-      "Reşat Nuri Güntekin",
-      "Ahmet Hamdi Tanpınar",
-      "Peyami Safa"
+      "Joule",
+      "Watt",
+      "Newton",
+      "Pascal",
+      "Volt"
     ],
-    "answer": 1,
-    "explain": "Halide Edib Adıvar"
+    "answer": 2,
+    "explain": "Newton (N)"
   },
   "posted": {
     "2026-11-17": {
@@ -2175,6 +2175,13 @@
         "item": "c001",
         "media_id": "18188263186435272",
         "at": "2026-12-27T12:00:42+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s047",
+        "media_id": "18136950913765800,18127945178055825",
+        "at": "2026-12-27T14:45:30+03:00",
+        "mode": "auto"
       }
     }
   },
