@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 71,
     "video": 68,
-    "story": 273,
+    "story": 274,
     "ad": 3,
     "tt_video": 69,
     "tt_carousel": 67
   },
   "last_story": {
-    "id": "s049",
+    "id": "s050",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "Saat tam 3:00'te akrep ile yelkovan arasındaki dar açı kaç derecedir?",
+    "subject": "Coğrafya",
+    "q": "Ekvatora yaklaştıkça ortalama sıcaklık genel olarak nasıl değişir?",
     "options": [
-      "60°",
-      "90°",
-      "120°",
-      "45°",
-      "180°"
+      "Azalır",
+      "Değişmez",
+      "Artar",
+      "Önce artar sonra azalır",
+      "Önce azalır sonra artar"
     ],
-    "answer": 1,
-    "explain": "Her saat aralığı 30° → 3 · 30 = 90°"
+    "answer": 2,
+    "explain": "Güneş ışınları daha dik açıyla gelir."
   },
   "posted": {
-    "2026-11-17": {
-      "story1": {
-        "kind": "story",
-        "item": "s001",
-        "media_id": "17952931053311660,17905018656372566",
-        "at": "2026-11-17T10:45:29+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c003",
-        "media_id": "18134546944706242",
-        "at": "2026-11-17T12:00:42+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s002",
-        "media_id": "18181613101442396,18131305168913670",
-        "at": "2026-11-17T14:45:27+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v014",
-        "media_id": "18129453127883566",
-        "at": "2026-11-17T16:00:40+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v001",
-        "media_id": "v_inbox_file~v2.7709155054720387092:SEND_TO_USER_INBOX",
-        "at": "2026-11-17T18:00:28+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s003",
-        "media_id": "18647153596001743,18178902418444376",
-        "at": "2026-11-17T19:45:30+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c013",
-        "media_id": "p_inbox_url~v2.7709201589763852309:SEND_TO_USER_INBOX",
-        "at": "2026-11-17T21:00:12+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s004",
-        "media_id": "18018601388967413,17868946002678543",
-        "at": "2026-11-17T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-18": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s049",
         "media_id": "17977238574191501,18151722124600467",
         "at": "2026-12-27T22:15:31+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-28": {
+      "story1": {
+        "kind": "story",
+        "item": "s050",
+        "media_id": "17894784774689815,18087006062352572",
+        "at": "2026-12-28T10:45:34+03:00",
         "mode": "auto"
       }
     }
