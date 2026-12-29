@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 73,
     "video": 70,
-    "story": 279,
+    "story": 280,
     "ad": 3,
     "tt_video": 71,
     "tt_carousel": 68
   },
   "last_story": {
-    "id": "s055",
+    "id": "s056",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "5! kaçtır?",
+    "subject": "Geometri",
+    "q": "Yarıçapı 3 birim olan çemberin çevresi kaçtır? (π = 3)",
     "options": [
-      "120",
-      "24",
-      "60",
-      "720",
-      "100"
+      "9",
+      "18",
+      "27",
+      "12",
+      "6"
     ],
-    "answer": 0,
-    "explain": "5 · 4 · 3 · 2 · 1 = 120"
+    "answer": 1,
+    "explain": "2 · π · r = 2 · 3 · 3 = 18"
   },
   "posted": {
     "2026-11-19": {
@@ -2194,6 +2194,13 @@
         "item": "v001",
         "media_id": "v_inbox_file~v2.7724740722850580500:SEND_TO_USER_INBOX",
         "at": "2026-12-29T18:00:24+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s056",
+        "media_id": "18108410183372382,18055757033815724",
+        "at": "2026-12-29T19:45:29+03:00",
+        "mode": "auto"
       }
     }
   },
