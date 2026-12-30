@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 73,
     "video": 70,
-    "story": 281,
+    "story": 282,
     "ad": 3,
     "tt_video": 71,
     "tt_carousel": 69
   },
   "last_story": {
-    "id": "s001",
+    "id": "s002",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "2³ + 2³ işleminin sonucu kaçtır?",
+    "subject": "Biyoloji",
+    "q": "Kanda oksijen taşıyan protein hangisidir?",
     "options": [
-      "12",
-      "64",
-      "16",
-      "8",
-      "32"
+      "İnsülin",
+      "Hemoglobin",
+      "Keratin",
+      "Pepsin",
+      "Kolajen"
     ],
-    "answer": 2,
-    "explain": "8 + 8 = 16"
+    "answer": 1,
+    "explain": "Hemoglobin alyuvarlarda oksijen taşır."
   },
   "posted": {
-    "2026-11-19": {
-      "story1": {
-        "kind": "story",
-        "item": "s009",
-        "media_id": "17868815373679903,17998053152843955",
-        "at": "2026-11-19T10:45:31+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c005",
-        "media_id": "17954291379053627",
-        "at": "2026-11-19T12:00:38+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s010",
-        "media_id": "18118072274269673,18037710803914178",
-        "at": "2026-11-19T14:45:34+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v002",
-        "media_id": "18103781597342050",
-        "at": "2026-11-19T16:01:23+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v003",
-        "media_id": "v_inbox_file~v2.7709897099940431893:SEND_TO_USER_INBOX",
-        "at": "2026-11-19T18:00:25+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s011",
-        "media_id": "17946482631363657,17954443617312141",
-        "at": "2026-11-19T19:45:32+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c001",
-        "media_id": "p_inbox_url~v2.7709943798646835220:SEND_TO_USER_INBOX",
-        "at": "2026-11-19T21:00:12+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s012",
-        "media_id": "18235360348335656,17907837249356538",
-        "at": "2026-11-19T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-20": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s001",
         "media_id": "17950456320376194,18131748490851272",
         "at": "2026-12-29T22:15:30+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-30": {
+      "story1": {
+        "kind": "story",
+        "item": "s002",
+        "media_id": "18179976274394783,18139500700774244",
+        "at": "2026-12-30T10:45:29+03:00",
         "mode": "auto"
       }
     }
