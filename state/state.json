@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 73,
     "video": 71,
-    "story": 282,
+    "story": 283,
     "ad": 3,
     "tt_video": 71,
     "tt_carousel": 69
   },
   "last_story": {
-    "id": "s002",
+    "id": "s003",
     "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Kanda oksijen taşıyan protein hangisidir?",
+    "subject": "Türkçe",
+    "q": "Hangisi bir bağlaçtır?",
     "options": [
-      "İnsülin",
-      "Hemoglobin",
-      "Keratin",
-      "Pepsin",
-      "Kolajen"
+      "güzel",
+      "koşmak",
+      "ve",
+      "hızlıca",
+      "kitap"
     ],
-    "answer": 1,
-    "explain": "Hemoglobin alyuvarlarda oksijen taşır."
+    "answer": 2,
+    "explain": "\"ve\" sözcükleri ve cümleleri bağlar."
   },
   "posted": {
     "2026-11-20": {
@@ -2175,6 +2175,13 @@
         "item": "v001",
         "media_id": "18125793197077137",
         "at": "2026-12-30T12:02:09+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s003",
+        "media_id": "18022220489978841,18235093231332412",
+        "at": "2026-12-30T14:45:31+03:00",
+        "mode": "auto"
       }
     }
   },
