@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 74,
     "video": 71,
-    "story": 285,
+    "story": 286,
     "ad": 3,
     "tt_video": 72,
     "tt_carousel": 70
   },
   "last_story": {
-    "id": "s005",
+    "id": "s006",
     "exam": "TYT",
-    "subject": "Fizik",
-    "q": "Hızın SI birimi hangisidir?",
+    "subject": "Kimya",
+    "q": "En elektronegatif element hangisidir?",
     "options": [
-      "m/s²",
-      "N",
-      "km/sa",
-      "m/s",
-      "J"
+      "Oksijen",
+      "Klor",
+      "Flor",
+      "Azot",
+      "Sodyum"
     ],
-    "answer": 3,
-    "explain": "Hız: metre bölü saniye (m/s)"
+    "answer": 2,
+    "explain": "Flor (F) en elektronegatif elementtir."
   },
   "posted": {
-    "2026-11-20": {
-      "story1": {
-        "kind": "story",
-        "item": "s013",
-        "media_id": "18127552964296519,18149436934564319",
-        "at": "2026-11-20T10:45:34+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v003",
-        "media_id": "18102289889443959",
-        "at": "2026-11-20T12:00:37+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s014",
-        "media_id": "17943873429390539,18170801350468617",
-        "at": "2026-11-20T14:45:32+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c006",
-        "media_id": "18131894032882265",
-        "at": "2026-11-20T16:00:32+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c002",
-        "media_id": "p_inbox_url~v2.7710268331210786824:SEND_TO_USER_INBOX",
-        "at": "2026-11-20T18:00:12+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s015",
-        "media_id": "17920687398469470,17955065217339834",
-        "at": "2026-11-20T20:20:14+03:00",
-        "mode": "manual"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v004",
-        "media_id": "v_inbox_file~v2.7710314595718006805:SEND_TO_USER_INBOX",
-        "at": "2026-11-20T21:00:38+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s016",
-        "media_id": "17954126427343079,18027046628867636",
-        "at": "2026-11-20T22:15:30+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-21": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s005",
         "media_id": "18032682587704762,17960637681036182",
         "at": "2026-12-30T22:15:33+03:00",
+        "mode": "auto"
+      }
+    },
+    "2026-12-31": {
+      "story1": {
+        "kind": "story",
+        "item": "s006",
+        "media_id": "18110283344566614,17999599467065950",
+        "at": "2026-12-31T10:45:30+03:00",
         "mode": "auto"
       }
     }
