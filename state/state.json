@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 75,
     "video": 73,
-    "story": 290,
+    "story": 291,
     "ad": 3,
     "tt_video": 73,
     "tt_carousel": 71
   },
   "last_story": {
-    "id": "s010",
+    "id": "s011",
     "exam": "TYT",
-    "subject": "Geometri",
-    "q": "Bir kenarı 5 birim olan karenin alanı kaçtır?",
+    "subject": "Biyoloji",
+    "q": "Protein sentezi hangi organelde yapılır?",
     "options": [
-      "20",
-      "10",
-      "25",
-      "15",
-      "30"
+      "Ribozom",
+      "Lizozom",
+      "Golgi",
+      "Koful",
+      "Sentrozom"
     ],
-    "answer": 2,
-    "explain": "5 · 5 = 25 birimkare"
+    "answer": 0,
+    "explain": "Ribozomlar protein sentezler."
   },
   "posted": {
     "2026-11-22": {
@@ -2175,6 +2175,13 @@
         "item": "v003",
         "media_id": "18095662424315964",
         "at": "2027-01-01T12:01:07+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s011",
+        "media_id": "18004491834030237,18155170123574180",
+        "at": "2027-01-01T14:45:27+03:00",
+        "mode": "auto"
       }
     }
   },
