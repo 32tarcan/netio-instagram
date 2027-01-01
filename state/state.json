@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 76,
     "video": 73,
-    "story": 291,
+    "story": 292,
     "ad": 3,
     "tt_video": 73,
     "tt_carousel": 72
   },
   "last_story": {
-    "id": "s011",
+    "id": "s012",
     "exam": "TYT",
-    "subject": "Biyoloji",
-    "q": "Protein sentezi hangi organelde yapılır?",
+    "subject": "Felsefe",
+    "q": "\"Tabula rasa\" hangi düşünürle özdeşleşir?",
     "options": [
-      "Ribozom",
-      "Lizozom",
-      "Golgi",
-      "Koful",
-      "Sentrozom"
+      "Platon",
+      "John Locke",
+      "Kant",
+      "Descartes",
+      "Hegel"
     ],
-    "answer": 0,
-    "explain": "Ribozomlar protein sentezler."
+    "answer": 1,
+    "explain": "Locke: zihin doğuşta boş bir levhadır."
   },
   "posted": {
     "2026-11-22": {
@@ -2194,6 +2194,13 @@
         "item": "c002",
         "media_id": "p_inbox_url~v2.7725853942629976082:SEND_TO_USER_INBOX",
         "at": "2027-01-01T18:00:11+03:00"
+      },
+      "story3": {
+        "kind": "story",
+        "item": "s012",
+        "media_id": "18262030732308972,18003919380021956",
+        "at": "2027-01-01T19:45:32+03:00",
+        "mode": "auto"
       }
     }
   },
