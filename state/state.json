@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 75,
     "video": 72,
-    "story": 289,
+    "story": 290,
     "ad": 3,
     "tt_video": 73,
     "tt_carousel": 71
   },
   "last_story": {
-    "id": "s009",
+    "id": "s010",
     "exam": "TYT",
-    "subject": "Matematik",
-    "q": "%20'si 30 olan sayı kaçtır?",
+    "subject": "Geometri",
+    "q": "Bir kenarı 5 birim olan karenin alanı kaçtır?",
     "options": [
-      "120",
-      "150",
-      "60",
-      "180",
-      "200"
+      "20",
+      "10",
+      "25",
+      "15",
+      "30"
     ],
-    "answer": 1,
-    "explain": "30 ÷ 0,2 = 150"
+    "answer": 2,
+    "explain": "5 · 5 = 25 birimkare"
   },
   "posted": {
-    "2026-11-21": {
-      "story1": {
-        "kind": "story",
-        "item": "s017",
-        "media_id": "18149393935576666,17968513005240291",
-        "at": "2026-11-21T10:45:31+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "carousel",
-        "item": "c007",
-        "media_id": "18180557254452883",
-        "at": "2026-11-21T12:00:40+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s018",
-        "media_id": "18288919411295939,17886658065628374",
-        "at": "2026-11-21T14:45:29+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "video",
-        "item": "v004",
-        "media_id": "18291002401293671",
-        "at": "2026-11-21T16:00:35+03:00"
-      },
-      "tt1": {
-        "kind": "tt_video",
-        "item": "v005",
-        "media_id": "v_inbox_file~v2.7710637461197867029:SEND_TO_USER_INBOX",
-        "at": "2026-11-21T18:00:27+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s019",
-        "media_id": "18103655726392339,18145666111716583",
-        "at": "2026-11-21T19:45:28+03:00",
-        "mode": "auto"
-      },
-      "tt2": {
-        "kind": "tt_carousel",
-        "item": "c003",
-        "media_id": "p_inbox_url~v2.7710684626544969748:SEND_TO_USER_INBOX",
-        "at": "2026-11-21T21:00:11+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s020",
-        "media_id": "17940033756405150,18423070801159298",
-        "at": "2026-11-21T22:10:02+03:00",
-        "mode": "manual"
-      }
-    },
     "2026-11-22": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s009",
         "media_id": "18020512895993288,18101392742160004",
         "at": "2026-12-31T22:15:29+03:00",
+        "mode": "auto"
+      }
+    },
+    "2027-01-01": {
+      "story1": {
+        "kind": "story",
+        "item": "s010",
+        "media_id": "18004476153110932,18106649999430169",
+        "at": "2027-01-01T10:45:34+03:00",
         "mode": "auto"
       }
     }
