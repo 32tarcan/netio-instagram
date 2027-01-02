@@ -2,81 +2,27 @@
   "pointers": {
     "carousel": 76,
     "video": 73,
-    "story": 293,
+    "story": 294,
     "ad": 3,
     "tt_video": 74,
     "tt_carousel": 72
   },
   "last_story": {
-    "id": "s013",
+    "id": "s014",
     "exam": "TYT",
-    "subject": "Fizik",
-    "q": "Dünya'da yerçekimi ivmesi yaklaşık kaç m/s²'dir?",
+    "subject": "Kimya",
+    "q": "NaCl'nin günlük hayattaki adı nedir?",
     "options": [
-      "9,8",
-      "1,6",
-      "3,7",
-      "24,8",
-      "5,5"
+      "Kireç",
+      "Sofra tuzu",
+      "Çamaşır sodası",
+      "Karbonat",
+      "Çamaşır suyu"
     ],
-    "answer": 0,
-    "explain": "Yaklaşık 9,8 m/s² (sorularda çoğu zaman 10 alınır)."
+    "answer": 1,
+    "explain": "NaCl: sodyum klorür, yani sofra tuzu."
   },
   "posted": {
-    "2026-11-22": {
-      "story1": {
-        "kind": "story",
-        "item": "s021",
-        "media_id": "18350404672250632,18097272287176077",
-        "at": "2026-11-22T10:45:30+03:00",
-        "mode": "auto"
-      },
-      "noon": {
-        "kind": "video",
-        "item": "v005",
-        "media_id": "17891936427688150",
-        "at": "2026-11-22T12:37:28+03:00"
-      },
-      "story2": {
-        "kind": "story",
-        "item": "s022",
-        "media_id": "18119337017028289,18117946271025338",
-        "at": "2026-11-22T14:45:30+03:00",
-        "mode": "auto"
-      },
-      "afternoon": {
-        "kind": "carousel",
-        "item": "c008",
-        "media_id": "18047041448839348",
-        "at": "2026-11-22T16:00:37+03:00"
-      },
-      "tt1": {
-        "kind": "tt_carousel",
-        "item": "c004",
-        "media_id": "p_inbox_url~v2.7711010520623335444:SEND_TO_USER_INBOX",
-        "at": "2026-11-22T18:00:11+03:00"
-      },
-      "story3": {
-        "kind": "story",
-        "item": "s023",
-        "media_id": "18101263214453958,17926262547221076",
-        "at": "2026-11-22T20:37:10+03:00",
-        "mode": "manual"
-      },
-      "tt2": {
-        "kind": "tt_video",
-        "item": "v006",
-        "media_id": "v_inbox_file~v2.7711056809584101396:SEND_TO_USER_INBOX",
-        "at": "2026-11-22T21:00:25+03:00"
-      },
-      "story4": {
-        "kind": "story",
-        "item": "s024",
-        "media_id": "17938040286413397,18400759891204181",
-        "at": "2026-11-22T22:15:27+03:00",
-        "mode": "auto"
-      }
-    },
     "2026-11-23": {
       "story1": {
         "kind": "story",
@@ -2213,6 +2159,15 @@
         "item": "s013",
         "media_id": "18117442112189770,18099881102169352",
         "at": "2027-01-01T22:15:29+03:00",
+        "mode": "auto"
+      }
+    },
+    "2027-01-02": {
+      "story1": {
+        "kind": "story",
+        "item": "s014",
+        "media_id": "18119613545242230,18249840547316174",
+        "at": "2027-01-02T10:45:29+03:00",
         "mode": "auto"
       }
     }
