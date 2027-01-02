@@ -2,25 +2,25 @@
   "pointers": {
     "carousel": 77,
     "video": 73,
-    "story": 294,
+    "story": 295,
     "ad": 3,
     "tt_video": 74,
     "tt_carousel": 72
   },
   "last_story": {
-    "id": "s014",
+    "id": "s015",
     "exam": "TYT",
-    "subject": "Kimya",
-    "q": "NaCl'nin günlük hayattaki adı nedir?",
+    "subject": "Tarih",
+    "q": "Malazgirt Savaşı hangi yıl yapıldı?",
     "options": [
-      "Kireç",
-      "Sofra tuzu",
-      "Çamaşır sodası",
-      "Karbonat",
-      "Çamaşır suyu"
+      "1071",
+      "1176",
+      "1243",
+      "1453",
+      "1040"
     ],
-    "answer": 1,
-    "explain": "NaCl: sodyum klorür, yani sofra tuzu."
+    "answer": 0,
+    "explain": "1071, Anadolu'nun kapıları Türklere açıldı."
   },
   "posted": {
     "2026-11-23": {
@@ -2175,6 +2175,13 @@
         "item": "c007",
         "media_id": "17987548323149541",
         "at": "2027-01-02T12:00:43+03:00"
+      },
+      "story2": {
+        "kind": "story",
+        "item": "s015",
+        "media_id": "17922573690262215,18022380566750766",
+        "at": "2027-01-02T14:45:28+03:00",
+        "mode": "auto"
       }
     }
   },
